@@ -1,2296 +1,3347 @@
-﻿1
-00:00:07,291 --> 00:00:09,958
-SEBELUMNYA DI FALLOUT
+1
+00:00:10,043 --> 00:00:13,126
+[Betty] Aku tahu
+kita semua sedang merasa sedih saat ini.
 
 2
-00:00:10,416 --> 00:00:13,041
-<i>Aku tahu kita semua terluka sekarang.</i>
+00:00:14,168 --> 00:00:17,001
+Namun prioritas kita adalah untuk mempertahankan
 
 3
-00:00:14,291 --> 00:00:18,833
-Namun, prioritas utama kita
-adalah menjaga keamanan Vault.
+00:00:17,043 --> 00:00:18,876
+Keamanan brankas ini.
 
 4
-00:00:18,875 --> 00:00:20,125
-Tak mau temukan Ayah.
+00:00:18,918 --> 00:00:20,168
+[Norm] Mereka tidak ingin menemukan Ayah.
 
 5
-00:00:20,250 --> 00:00:21,958
-Atau mereka tak bisa memimpin.
+00:00:20,293 --> 00:00:22,001
+Jika mereka melakukannya,
+mereka tidak akan bisa memegang kendali.
 
 6
-00:00:22,541 --> 00:00:23,583
-<i>Kubawa Ayah pulang.</i>
+00:00:22,084 --> 00:00:23,668
+[Lucy] Aku akan membawanya pulang.
 
 7
-00:00:25,375 --> 00:00:26,458
+00:00:25,418 --> 00:00:26,501
 Pukul dia lagi!
 
 8
-00:00:30,666 --> 00:00:31,708
-Tembak!
+00:00:26,584 --> 00:00:27,459
+[geraman]
 
 9
-00:00:33,041 --> 00:00:35,750
-Kau bajingan bodoh, ini semua salahmu.
+00:00:28,834 --> 00:00:31,209
+-[meraung]
+-[Titus] Oh! Tembak!
 
 10
-00:00:36,791 --> 00:00:39,291
--Kau akan dibunuh.
-<i>-Tidak jika kubawa target.</i>
+00:00:33,084 --> 00:00:35,793
+Dasar bajingan bodoh,
+kau tahu ini semua salahmu.
 
 11
-00:00:39,375 --> 00:00:42,750
-Kau dapat mengubah masa depan
+00:00:35,834 --> 00:00:37,584
+Mereka akan membunuhmu karena ini.
 
 12
-00:00:42,833 --> 00:00:45,958
-kalau bisa membawaku ke Moldaver.
+00:00:37,709 --> 00:00:39,334
+[Maximus] Tidak, jika aku membawa kembali targetnya.
 
 13
-00:00:47,208 --> 00:00:48,250
-Hanya kepalaku.
+00:00:39,418 --> 00:00:42,126
+[Wilzig] Kamu bisa mengubah masa depan
 
 14
-00:00:49,791 --> 00:00:51,875
-<i>Kau penghuni Vault.</i>
+00:00:42,209 --> 00:00:46,043
+Jika Anda bisa mengantar saya ke Moldaver.
 
 15
-00:00:52,416 --> 00:00:55,666
-<i>Jika mau bertahan,
-bertingkahlah seperti penghuni permukaan.</i>
+00:00:47,001 --> 00:00:48,334
+Hanya kepalaku.
 
 16
-00:00:57,000 --> 00:01:00,875
-<i>Pertanyaannya, apa kau
-masih menginginkan hal yang sama,</i>
+00:00:48,876 --> 00:00:51,918
+Kamu adalah penghuni bunker,
 
 17
-00:01:04,208 --> 00:01:08,000
-<i>ketika kau berubah
-menjadi orang yang berbeda?</i>
+00:00:52,001 --> 00:00:53,793
+tetapi jika kamu ingin bertahan hidup,
 
 18
-00:01:23,416 --> 00:01:27,083
-PERMULAAN
+00:00:53,876 --> 00:00:55,751
+Anda perlu mulai bertingkah
+seperti penghuni permukaan.
 
 19
-00:01:42,291 --> 00:01:43,500
-Tolong, Pak.
+00:00:57,043 --> 00:00:58,334
+Pertanyaannya adalah,
 
 20
-00:01:44,458 --> 00:01:47,291
-Tolong hentikan.
+00:00:58,418 --> 00:01:00,959
+Apakah kamu masih menginginkan hal yang sama...?
 
 21
-00:01:50,375 --> 00:01:55,333
-Ada eulogi Meksiko kuno:
-<i>"Feo, fuerte, y formal."</i>
+00:01:04,043 --> 00:01:08,043
+...ketika kamu telah menjadi
+hewan yang sama sekali berbeda?
 
 22
-00:01:56,208 --> 00:02:00,916
-Artinya, "Dia jelek, kuat,
-dan memiliki harga diri."
+00:01:21,418 --> 00:01:23,418
+[musik barat diputar]
 
 23
-00:02:01,583 --> 00:02:02,875
-Joey,
+00:01:29,084 --> 00:01:31,084
+[pria mendengus]
 
 24
-00:02:04,166 --> 00:02:06,375
-kau punya dua dari tiga hal itu.
+00:01:34,793 --> 00:01:36,793
+♪ ♪
 
 25
-00:02:22,000 --> 00:02:23,625
-Apa aku harus membunuhnya?
+00:01:42,209 --> 00:01:44,459
+[Penjahat] Tolong, Tuan.
 
 26
-00:02:23,708 --> 00:02:24,541
-<i>Cut!</i>
+00:01:44,543 --> 00:01:47,501
+Tolong, Pak, tolong.
 
 27
-00:02:26,458 --> 00:02:27,291
-Tampak bagus.
+00:01:50,543 --> 00:01:52,626
+Ada sebuah pidato penghormatan lama dari Meksiko.
 
 28
-00:02:28,000 --> 00:02:29,416
-Bisa panggil penata rias?
+00:01:52,709 --> 00:01:55,709
+Jelek, kuat, dan formal.
 
 29
-00:02:29,500 --> 00:02:32,208
-Emile, ke sini. Aku mau bicara denganmu.
+00:01:55,793 --> 00:01:58,959
+Artinya dia jelek, kuat,
 
 30
-00:02:32,291 --> 00:02:35,166
-Ini dia. Hari melelahkan.
-Itu adegan yang bagus.
+00:01:59,043 --> 00:02:01,001
+dan memiliki martabat.
 
 31
-00:02:35,250 --> 00:02:38,416
-Dengar, aku harus bicara
-tentang halaman baru ini.
+00:02:01,084 --> 00:02:02,959
+Baiklah, Joey,
 
 32
-00:02:38,500 --> 00:02:40,375
-Aku petugas hukum, bukan?
+00:02:03,043 --> 00:02:06,751
+Saya beri Anda
+dua dari tiga poin untuk hal itu.
 
 33
-00:02:40,875 --> 00:02:43,916
-Kenapa tak menangkapnya seperti biasa?
+00:02:08,293 --> 00:02:10,293
+[merintih]
 
 34
-00:02:44,000 --> 00:02:47,583
-Penontonnya, Coop, ya?
-Mereka sudah tahu kau pria baik.
+00:02:21,501 --> 00:02:23,543
+Apakah aku benar-benar harus membunuhnya?
 
 35
-00:02:47,666 --> 00:02:51,250
-Mereka ingin lihat bahkan pria baik
-dapat bertindak ekstrem...
+00:02:23,626 --> 00:02:26,459
+-[sutradara] Potong.
+-[bel berbunyi]
 
 36
-00:02:51,333 --> 00:02:53,791
-Aku mengerti, tetapi itu bukan aku, Emile,
+00:02:29,251 --> 00:02:31,793
+Emil, bisakah kamu kemari?
+Aku perlu bicara denganmu sebentar.
 
 37
-00:02:53,875 --> 00:02:56,791
-bukan yang kulakukan.
-Apa Bob di sekitar sini?
+00:02:31,876 --> 00:02:33,126
+Ya, ini dia.
 
 38
-00:02:56,875 --> 00:02:58,708
-Bob dipecat, Coop.
+00:02:33,209 --> 00:02:35,251
+Itu hari yang luar biasa, Jorge.
+Itu adegan yang hebat.
 
 39
-00:02:58,791 --> 00:03:01,416
--Apa?
--Studio memecatnya.
+00:02:35,334 --> 00:02:38,209
+Dengar, aku harus bicara denganmu
+tentang halaman-halaman baru ini, kau tahu?
 
 40
-00:03:01,500 --> 00:03:02,333
-Kenapa?
+00:02:38,293 --> 00:02:40,501
+Maksudku, aku kan sheriff, ya?
 
 41
-00:03:03,208 --> 00:03:04,458
-Ternyata,
+00:02:40,584 --> 00:02:42,793
+Nah, kenapa saya tidak bisa menangkap orang itu
+seperti yang biasanya saya lakukan?
 
 42
-00:03:05,125 --> 00:03:07,458
-Bob sedikit komunis.
+00:02:42,876 --> 00:02:45,793
+-Itulah yang saya lakukan. Baiklah.
+-Audiens… penonton, Coop, ya?
 
 43
-00:03:07,541 --> 00:03:08,625
--Komunis?
--Ya.
+00:02:45,876 --> 00:02:47,668
+Mereka sudah tahu bahwa kamu adalah pria yang baik.
 
 44
-00:03:08,708 --> 00:03:11,041
--Cadillac Bob?
--Cadillac Bob.
+00:02:47,751 --> 00:02:49,918
+Mereka ingin melihat bahwa bahkan orang baik sekalipun
 
 45
-00:03:11,125 --> 00:03:13,541
--Sayang sekali, penulis yang hebat.
--Ya.
+00:02:50,001 --> 00:02:52,418
+-Seperti dirimu sendiri, terkadang kita bisa
+terlalu dipancing emosi.
+-Ya, aku mengerti itu.
 
 46
-00:03:13,625 --> 00:03:15,833
-Salah satu yang terbaik, tetapi pergi,
+00:02:52,501 --> 00:02:54,543
+Tapi itu bukan keahlianku,
+kau tahu, Emil, bukan itu yang kulakukan.
 
 47
-00:03:15,916 --> 00:03:18,041
-itulah kenapa film ini sangat penting.
+00:02:54,626 --> 00:02:57,001
+Maksudku, apakah Bob,
+apakah Bob ada di sekitar sini?
 
 48
-00:03:18,125 --> 00:03:20,500
--Benar.
--Ini jenis baru dari koboi,
+00:02:57,084 --> 00:02:59,334
+-Bob dipecat, Coop.
+-Apa?
 
 49
-00:03:20,583 --> 00:03:23,250
-kekuatan individu
-saat situasi serius muncul,
+00:02:59,418 --> 00:03:01,334
+Pihak studio memecatnya.
 
 50
-00:03:23,333 --> 00:03:25,458
-Amerika baru, itu maksudku.
+00:03:01,418 --> 00:03:02,959
+Mengapa?
 
 51
-00:03:25,541 --> 00:03:27,750
-Itu sebabnya akan jadi bagus
+00:03:03,043 --> 00:03:05,001
+Ternyata...
 
 52
-00:03:27,833 --> 00:03:31,666
-kalau kau menembak dia di kepala, ya?
+00:03:05,084 --> 00:03:07,418
+Bob agak komunis.
 
 53
-00:03:32,333 --> 00:03:34,125
-Tolong! Karena di sini,
+00:03:07,501 --> 00:03:09,418
+-Seorang komunis? Cadillac Bob?
+-Ya.
 
 54
-00:03:34,208 --> 00:03:37,708
-hanya kau, senjatamu, dan prinsipmu
+00:03:09,501 --> 00:03:11,209
+Cadillac Bob! Dia yang itu.
 
 55
-00:03:37,791 --> 00:03:39,791
-yang menertibkan barat yang liar.
+00:03:11,293 --> 00:03:13,418
+-Wah, sayang sekali,
+dia penulis yang hebat.
+-Sangat disayangkan.
 
 56
-00:03:39,875 --> 00:03:43,041
-Kita lanjutkan setelah makan siang, ya?
+00:03:13,501 --> 00:03:15,793
+Salah satu yang terbaik, tapi dia harus pergi.
 
 57
-00:03:48,166 --> 00:03:51,250
-Apa kau akan membagi
-gulali anggur itu pada kami?
+00:03:15,876 --> 00:03:18,126
+Itulah mengapa film ini sangat penting.
 
 58
-00:03:51,333 --> 00:03:53,916
-Bukan anggur. Lavender.
+00:03:18,209 --> 00:03:20,209
+-Benar.
+-Begini, ini adalah jenis film koboi baru.
 
 59
-00:03:55,041 --> 00:03:58,458
-Kalau suka rasa lavender,
-kenapa tak minum sebotol parfum?
+00:03:20,293 --> 00:03:23,584
+Kekuatan individu
+saat keadaan sulit.
 
 60
-00:03:59,833 --> 00:04:03,875
-Banyak orang menuliskannya
-sebagai selera wanita tua,
+00:03:23,668 --> 00:03:25,918
+Amerika yang baru,
+itulah sebabnya aku memberitahumu...
 
 61
-00:04:03,958 --> 00:04:07,250
-tetapi itu halus, genit.
+00:03:26,001 --> 00:03:28,959
+itulah mengapa akan
+sangat bagus jika Anda bisa...
 
 62
-00:04:08,000 --> 00:04:10,541
-Rasanya seperti disentuh
-untuk pertama kali.
+00:03:29,043 --> 00:03:31,751
+Tembak Jorge tepat di kepalanya, ya?
 
 63
-00:04:13,541 --> 00:04:15,208
-Boleh kucoba?
+00:03:31,834 --> 00:03:34,209
+-Tolong. Karena di sini...
+-Baik.
 
 64
-00:04:29,875 --> 00:04:34,125
-Itu hal terburuk
-yang pernah kumasukkan dalam mulutku.
+00:03:34,293 --> 00:03:38,376
+...hanyalah kau, senjatamu,
+dan kode etik pribadimu yang menegakkan ketertiban.
 
 65
-00:04:35,000 --> 00:04:36,833
--Mengerikan.
--Gulali?
+00:03:38,459 --> 00:03:40,876
+-ke Wild Wild West!
+-Ya. Eh, hei, ayo, eh,
 
 66
-00:04:38,125 --> 00:04:40,000
-Kau harus tanya pada ibumu.
+00:03:40,959 --> 00:03:42,959
+Baiklah, kita lanjutkan setelah makan siang, oke?
 
 67
-00:04:40,083 --> 00:04:42,166
--Tolong, Bu?
--Tentu, Sayang.
+00:03:48,043 --> 00:03:51,209
+Apakah kamu akan menyisakan sedikit
+permen anggur itu untuk kita semua?
 
 68
-00:04:44,000 --> 00:04:45,750
-Sulit dipercaya.
+00:03:51,293 --> 00:03:54,001
+Ini bukan anggur. Ini lavender.
 
 69
-00:04:45,833 --> 00:04:46,916
-Hei.
+00:03:55,043 --> 00:03:56,793
+Nah, jika Anda menyukai rasa lavender,
 
 70
-00:04:48,041 --> 00:04:49,458
-Maaf, riasan.
+00:03:56,876 --> 00:03:58,543
+Mengapa tidak sekalian meminum sebotol parfum saja?
 
 71
-00:04:55,875 --> 00:04:58,250
-Maaf, lipstik.
+00:03:59,793 --> 00:04:02,918
+Anda tahu, banyak orang
+menganggapnya sebagai cita rasa khas wanita tua,
 
 72
-00:04:58,333 --> 00:04:59,250
-Tak apa.
+00:04:03,001 --> 00:04:05,543
+Tapi itu tidak terlalu kentara.
 
 73
-00:05:00,250 --> 00:05:02,166
--Oke, kita harus pergi.
--Baiklah.
+00:04:05,626 --> 00:04:07,834
+Genit.
 
 74
-00:05:02,250 --> 00:05:04,000
-Fotografer siap dan menunggu.
+00:04:07,918 --> 00:04:11,043
+Rasanya seperti disentuh seseorang
+untuk pertama kalinya.
 
 75
-00:05:04,083 --> 00:05:05,333
-Oke, apa ini?
+00:04:12,751 --> 00:04:15,293
+Baiklah, bolehkah saya?
 
 76
-00:05:05,416 --> 00:05:08,791
-Sedikit perubahan kostum untukmu,
-Tuan Howard.
+00:04:21,000 --> 00:04:23,000
+Mm.
 
 77
-00:05:09,625 --> 00:05:10,875
-Oke.
+00:04:28,584 --> 00:04:31,834
+-Um, itu hal terburuk...
+-[tertawa]
 
 78
-00:05:12,625 --> 00:05:14,208
-Lihat ini.
+00:04:31,918 --> 00:04:34,209
+...yang pernah saya masukkan ke dalam mulut saya.
 
 79
-00:05:17,916 --> 00:05:19,750
-Bahkan dibuat dalam warnamu.
+00:04:34,293 --> 00:04:36,459
+-Itu mengerikan.
+-Taffy?
 
 80
-00:05:20,750 --> 00:05:22,125
-Kita lihat apa itu cocok.
+00:04:36,543 --> 00:04:39,668
+Eh, kamu harus tanya ibumu.
 
 81
-00:05:23,250 --> 00:05:26,333
-Oke, Janey, ayo pergi.
+00:04:39,750 --> 00:04:42,250
+-Tolong, Bu?
+-Tentu, sayang.
 
 82
-00:05:27,041 --> 00:05:28,708
--Ayo.
--Apa kau gugup?
+00:04:42,334 --> 00:04:44,459
+Oh, wow.
 
 83
-00:05:30,250 --> 00:05:32,541
-Jangan cemas, Sayang. Dia profesional.
+00:04:44,543 --> 00:04:46,500
+Luar biasa. Hei.
 
 84
-00:05:35,250 --> 00:05:37,875
-Hei, kau ingin balapan? Oke!
+00:04:46,584 --> 00:04:47,959
+Mm.
 
 85
-00:06:46,916 --> 00:06:48,708
-Ayo, mari cari sisa dirinya.
+00:04:48,043 --> 00:04:49,543
+Oh, maaf, riasan wajah.
 
 86
-00:08:06,791 --> 00:08:08,041
-MEREK YUMYUM
-TELUR ISI
+00:04:55,750 --> 00:04:58,334
+Maaf, lipstik.
 
 87
-00:08:16,666 --> 00:08:21,166
-Baiklah, apa yang spesial darimu?
+00:04:58,418 --> 00:05:00,251
+Saya akan mengambilnya.
 
 88
-00:08:34,666 --> 00:08:36,125
-Baiklah.
+00:05:00,334 --> 00:05:02,001
+-Oke, kita harus segera berangkat.
+-Baik.
 
 89
-00:08:37,125 --> 00:08:38,541
-Jaga rahasiamu, Tuan.
+00:05:02,084 --> 00:05:03,751
+Fotografer sudah siap dan menunggu.
 
 90
-00:08:40,875 --> 00:08:41,958
-Untuk berjaga-jaga.
+00:05:03,834 --> 00:05:05,376
+Oke, ini apa?
 
 91
-00:08:48,750 --> 00:08:51,250
-Untuk membuatmu lebih aman.
+00:05:05,459 --> 00:05:08,584
+Anda perlu berganti kostum sedikit , Tuan Howard.
 
 92
-00:08:52,500 --> 00:08:54,541
-MENGHUBUNGKAN PELACAK...
-DIAKTIFKAN
+00:05:08,668 --> 00:05:10,668
+Ah, oke.
 
 93
-00:09:07,333 --> 00:09:08,333
-Ya.
+00:05:12,209 --> 00:05:14,834
+Oh, lihat itu.
 
 94
-00:09:08,916 --> 00:09:09,916
-Tepat ukuran.
+00:05:16,834 --> 00:05:20,250
+Mereka bahkan membuatnya dalam warna favoritmu.
 
 95
-00:09:30,416 --> 00:09:32,583
-Kesatria itu hebat, ya?
+00:05:20,334 --> 00:05:22,375
+Mari kita lihat apakah cocok.
 
 96
-00:09:35,750 --> 00:09:37,375
-Aku ingin tahu siapa dia.
+00:05:22,459 --> 00:05:24,334
+Oke, Janey.
 
 97
-00:10:02,708 --> 00:10:03,875
-<i>Kesatria Titus.</i>
+00:05:24,418 --> 00:05:26,750
+Ayo pergi.
 
 98
-00:10:09,125 --> 00:10:10,333
-<i>Kesatria Titus.</i>
+00:05:26,834 --> 00:05:28,459
+Ayo, kemari. Kemari.
 
 99
-00:10:18,500 --> 00:10:19,541
-<i>Kesatria Titus.</i>
+00:05:28,543 --> 00:05:30,543
+[berbicara tidak jelas]
 
 100
-00:10:22,666 --> 00:10:24,083
-Ini Kesatria Titus.
+00:05:31,793 --> 00:05:33,793
+[musik yang menarik diputar]
 
 101
-00:10:25,166 --> 00:10:26,000
-Ganti.
+00:05:40,043 --> 00:05:42,209
+♪ ♪
 
 102
-00:10:26,083 --> 00:10:29,125
-Ini Sersan Shortshight.
-Kau melewatkan pendaftaran.
+00:05:56,793 --> 00:05:58,834
+[batuk]
 
 103
-00:10:33,208 --> 00:10:34,208
-Kami diserang.
+00:06:03,918 --> 00:06:05,918
+[batuk]
 
 104
-00:10:35,458 --> 00:10:36,791
-<i>Oleh sebuah monster.</i>
+00:06:21,125 --> 00:06:22,125
+[meludah]
 
 105
-00:10:37,500 --> 00:10:39,416
-<i>Pengawalku gugur dalam pertempuran.</i>
+00:06:22,209 --> 00:06:23,459
+[batuk]
 
 106
-00:10:39,500 --> 00:10:41,166
-Dia meninggal dengan terhormat
+00:06:29,750 --> 00:06:31,875
+[batuk]
 
 107
-00:10:42,541 --> 00:10:43,541
-dan kemuliaan.
+00:06:31,959 --> 00:06:34,000
+[mengi]
 
 108
-00:10:44,250 --> 00:10:45,625
-Bodoh.
+00:06:36,043 --> 00:06:38,043
+[musik menegangkan dimainkan]
 
 109
-00:10:45,708 --> 00:10:48,625
-Dimengerti, kami berikan
-pengawal pengganti segera.
+00:06:41,793 --> 00:06:43,084
+[CX404 merintih]
 
 110
-00:10:48,708 --> 00:10:51,125
-Tidak, aku baik-baik saja.
+00:06:46,918 --> 00:06:49,500
+Ayo, kita cari bagian tubuhnya yang lain.
 
 111
-00:10:51,791 --> 00:10:52,791
-Semua baik di sini.
+00:06:49,584 --> 00:06:51,375
+[menggerutu]
 
 112
-00:10:52,875 --> 00:10:54,916
-<i>Tenang, ada banyak pengawal.</i>
+00:06:52,459 --> 00:06:54,084
+[CX404 menggonggong]
 
 113
-00:10:55,000 --> 00:10:56,291
-<i>Dapatkan pengawalmu...</i>
+00:06:56,834 --> 00:06:58,418
+[menggonggong]
 
 114
-00:11:06,833 --> 00:11:09,041
-Aku akan segera kembali.
+00:07:05,834 --> 00:07:07,834
+♪ ♪
 
 115
-00:11:19,500 --> 00:11:23,500
-{\an8}PERBAIKAN
+00:07:14,376 --> 00:07:16,875
+[♪ The Ink Spots: "Mungkin"]
 
 116
-00:11:42,750 --> 00:11:45,583
-Bisa kuperbaiki. Biayanya lima Kap.
+00:07:24,834 --> 00:07:29,709
+♪ Mungkin ♪
 
 117
-00:11:55,458 --> 00:11:56,958
-Bisa empat saja?
+00:07:29,793 --> 00:07:34,959
+♪ Kau akan mengingatku ♪
 
 118
-00:12:01,708 --> 00:12:02,541
-Tidak.
+00:07:35,043 --> 00:07:38,918
+♪ Saat kalian semua ♪
 
 119
-00:12:19,083 --> 00:12:24,083
-DOKTER GIGI
-KAMI MEMBELI GIGI
+00:07:39,000 --> 00:07:42,918
+♪ Sendirian ♪
 
 120
-00:12:26,750 --> 00:12:28,875
-Ekstra jika lakukan dengan cepat.
+00:07:44,918 --> 00:07:47,875
+♪ Mungkin ♪
 
 121
-00:12:33,708 --> 00:12:34,708
-Terima kasih.
+00:07:47,959 --> 00:07:52,459
+♪ Dia yang sedang menunggu ♪
 
 122
-00:12:55,333 --> 00:12:56,333
-Hei.
+00:07:52,543 --> 00:07:55,668
+♪ Untukmu ♪
 
 123
-00:12:57,083 --> 00:12:57,916
-Berengsek!
+00:07:55,750 --> 00:08:00,209
+♪ Akan terbukti tidak benar ♪
 
 124
-00:13:02,625 --> 00:13:04,708
-Menjauh dari baju besi.
+00:08:00,293 --> 00:08:03,001
+♪ Lalu apa yang akan terjadi ♪
 
 125
-00:13:05,833 --> 00:13:06,791
-Ayo.
+00:08:03,084 --> 00:08:06,334
+♪ Kamu juga? ♪
 
 126
-00:13:10,375 --> 00:13:11,625
-Usir dia.
+00:08:06,418 --> 00:08:11,459
+♪ Mungkin ♪
 
 127
-00:13:40,041 --> 00:13:41,416
-Milik yang menemukan...
+00:08:11,543 --> 00:08:15,876
+♪ Kau akan duduk dan menghela napas...
 
 128
-00:13:43,416 --> 00:13:44,666
-Tuanku.
+00:08:15,959 --> 00:08:17,750
+Baiklah.
 
 129
-00:13:48,583 --> 00:13:49,416
-Tolong.
+00:08:17,834 --> 00:08:21,250
+Apa yang membuat Anda begitu istimewa?
 
 130
-00:14:01,875 --> 00:14:03,333
-Mari buka dia.
+00:08:21,334 --> 00:08:24,375
+♪ Kami sudah dekat…
 
 131
-00:14:05,250 --> 00:14:06,583
-Buka!
+00:08:24,459 --> 00:08:25,418
+Aduh!
 
 132
-00:14:07,416 --> 00:14:09,333
-Apa yang kau lakukan, Bodoh?
+00:08:27,084 --> 00:08:30,084
+♪ Mungkin ♪
 
 133
-00:14:09,416 --> 00:14:11,625
-Kanan kencang, kiri longgar.
+00:08:30,168 --> 00:08:31,750
+♪ Kamu akan…
 
 134
-00:14:37,041 --> 00:14:38,500
-Persetan!
+00:08:31,834 --> 00:08:33,708
+Aduh!
 
 135
-00:15:24,500 --> 00:15:25,750
-Menjauh dariku!
+00:08:33,793 --> 00:08:36,708
+Oke, oke.
 
 136
-00:15:25,833 --> 00:15:26,916
-Hajar dia!
+00:08:36,793 --> 00:08:38,708
+Simpan rahasiamu, Tuan.
 
 137
-00:15:29,083 --> 00:15:30,333
-Baju besiku!
+00:08:38,793 --> 00:08:40,793
+♪ Apakah semuanya...
 
 138
-00:15:39,833 --> 00:15:41,208
-Hajar dia.
+00:08:40,875 --> 00:08:42,875
+Untuk berjaga-jaga.
 
 139
-00:15:50,833 --> 00:15:52,000
-Sial!
+00:08:48,583 --> 00:08:50,668
+Untuk menjaga keamanan Anda lebih maksimal.
 
 140
-00:16:22,250 --> 00:16:24,791
-Tidak.
+00:08:50,751 --> 00:08:56,001
+♪ Siapa yang menunggumu...
 
 141
-00:16:35,666 --> 00:16:39,958
-{\an8} <i>Harap tenang. Ini Persaudaraan.</i>
+00:08:56,083 --> 00:08:57,626
+Hmm.
 
 142
-00:16:45,583 --> 00:16:47,000
-<i>Harap tenang.</i>
+00:08:57,708 --> 00:09:00,459
+♪ Akan terbukti tidak benar...
 
 143
-00:16:59,333 --> 00:17:00,583
-Oke.
+00:09:00,543 --> 00:09:01,501
+Hah.
 
 144
-00:17:02,958 --> 00:17:03,791
-Sial.
+00:09:01,584 --> 00:09:05,543
+♪ Lalu apa yang akan saya lakukan? ♪
 
 145
-00:17:25,208 --> 00:17:26,208
-Kesatria Titus.
+00:09:06,834 --> 00:09:08,668
+Di sana.
 
 146
-00:17:27,250 --> 00:17:28,250
-Aku Thaddeus.
+00:09:08,751 --> 00:09:11,459
+Nyaman sekali. [tertawa kecil]
 
 147
-00:17:30,208 --> 00:17:32,000
-Senang menjadi bawahanmu.
+00:09:13,626 --> 00:09:15,626
+[menghela napas]
 
 148
-00:17:34,291 --> 00:17:36,666
-Aku bersumpah melindungi dan melayanimu,
+00:09:15,709 --> 00:09:17,459
+[berdehem]
 
 149
-00:17:36,750 --> 00:17:38,333
-sesuai penilaianmu.
+00:09:18,501 --> 00:09:22,001
+♪ Berharap bahwa aku ♪
 
 150
-00:17:42,291 --> 00:17:45,875
-Tuanku, apa aku mengatakan
-sesuatu yang salah?
+00:09:22,084 --> 00:09:25,209
+♪ Kami dekat ♪
 
 151
-00:17:51,041 --> 00:17:54,208
-Entah apa salahku, tetapi aku minta maaf!
+00:09:25,293 --> 00:09:27,834
+♪ Kemudian ♪
 
 152
-00:17:54,916 --> 00:17:56,583
-Kumohon!
+00:09:27,918 --> 00:09:30,168
+♪ Mungkin...
 
 153
-00:17:57,208 --> 00:17:58,208
-Kumohon.
+00:09:30,251 --> 00:09:32,708
+Wah, ksatria itu
+memang hebat sekali, ya?
 
 154
-00:17:59,333 --> 00:18:01,750
-Kesatria Titus! Kumohon!
+00:09:32,793 --> 00:09:35,418
+♪ Kembalilah...
 
 155
-00:18:01,833 --> 00:18:03,041
-Akan kulakukan apa pun!
+00:09:35,501 --> 00:09:37,876
+Aku penasaran, siapa dia?
 
 156
-00:18:05,500 --> 00:18:07,125
-Bangkitlah, Pengawalku,
+00:09:38,958 --> 00:09:43,708
+♪ Dan mungkin ♪
 
 157
-00:18:08,791 --> 00:18:10,208
-dan bersihkan ini.
+00:09:43,793 --> 00:09:46,001
+♪ Akan kukatakan ♪
 
 158
-00:18:13,708 --> 00:18:15,500
-Tentu saja, Kesatria Titus.
+00:09:46,083 --> 00:09:50,543
+♪ Mungkin ♪♪
 
 159
-00:18:19,291 --> 00:18:21,708
-Aku juga bawa perintah baru
-dari Tetua Pendeta,
+00:10:00,126 --> 00:10:02,251
+[ayam berkokok]
 
 160
-00:18:23,125 --> 00:18:24,625
-yang akan kusampaikan.
+00:10:02,334 --> 00:10:03,959
+[Petugas komunikasi] Knight Titus.
 
 161
-00:18:27,416 --> 00:18:30,666
-Kita bukan satu-satunya
-yang mencari sisa dari Dunia Lama.
+00:10:08,709 --> 00:10:10,793
+Ksatria Titus.
 
 162
-00:18:31,333 --> 00:18:33,041
-Tetua Pendeta berkata
+00:10:17,543 --> 00:10:19,793
+Ksatria Titus!
 
 163
-00:18:33,125 --> 00:18:36,541
-yang mendapatkan target
-akan mengendalikan Tanah Terbiar.
+00:10:22,001 --> 00:10:24,043
+[suara lebih dalam] Ini Ksatria Titus.
 
 164
-00:18:37,541 --> 00:18:40,666
-Dan bunuh siapa pun yang menghalangi kita.
+00:10:24,126 --> 00:10:26,084
+Lebih.
 
 165
-00:18:46,791 --> 00:18:48,125
-Mengerti.
+00:10:26,168 --> 00:10:27,584
+Ini adalah Bintara Muda Berwawasan Luas.
 
 166
-00:19:18,333 --> 00:19:21,875
-NAVIGASI
+00:10:27,668 --> 00:10:29,209
+Anda melewatkan waktu check-in.
 
 167
-00:20:01,583 --> 00:20:02,708
-Kau suka rumput?
+00:10:32,501 --> 00:10:35,458
+Kami diserang, eh,
 
 168
-00:20:14,041 --> 00:20:15,041
-Hai.
+00:10:35,543 --> 00:10:37,626
+oleh suatu kekejian.
 
 169
-00:21:19,416 --> 00:21:20,958
-PELACAK
+00:10:37,708 --> 00:10:39,501
+Pengawalku gugur dalam pertempuran.
 
 170
-00:21:45,833 --> 00:21:46,916
-Halo lagi.
+00:10:39,583 --> 00:10:41,958
+Dia meninggal dengan terhormat.
 
 171
-00:21:51,583 --> 00:21:52,750
-Di mana itu?
+00:10:42,043 --> 00:10:44,043
+Dan kemuliaan.
 
 172
-00:21:52,833 --> 00:21:54,041
-Kepalanya.
+00:10:45,751 --> 00:10:48,626
+Baik. Kami akan
+segera mencarikan pengawal pengganti untuk Anda.
 
 173
-00:22:08,083 --> 00:22:09,833
-Tidak. Oke.
+00:10:48,708 --> 00:10:51,208
+Tidak! Tidak, aku baik-baik saja.
 
 174
-00:22:09,916 --> 00:22:11,458
-Aku tidak tahu di mana itu.
+00:10:51,293 --> 00:10:53,418
+-Semuanya baik-baik saja di sini.
+-Tidak ada masalah.
 
 175
-00:22:12,041 --> 00:22:13,416
-Aku kehilangannya.
+00:10:53,501 --> 00:10:55,333
+Kami punya banyak bangsawan.
 
 176
-00:22:16,333 --> 00:22:17,333
-Aku kehilangannya.
+00:10:55,418 --> 00:10:56,376
+TIDAK.
 
 177
-00:22:37,750 --> 00:22:39,000
-Gulper mendapatkannya?
+00:11:06,418 --> 00:11:07,959
+Ya, eh...
 
 178
-00:22:53,708 --> 00:22:54,916
-RUANG DEWAN
+00:11:08,043 --> 00:11:10,334
+Aku akan segera kembali.
 
 179
-00:23:02,583 --> 00:23:03,583
-Kau baik-baik saja?
+00:11:10,418 --> 00:11:12,876
+[musik menegangkan dimainkan]
 
 180
-00:23:04,250 --> 00:23:05,333
-Ya.
+00:11:19,001 --> 00:11:21,001
+[obrolan tidak jelas]
 
 181
-00:23:06,208 --> 00:23:07,250
-Aku dipindahkan.
+00:11:42,333 --> 00:11:43,751
+[gema metalik] Aku bisa memperbaikinya.
 
 182
-00:23:07,833 --> 00:23:09,958
-Masalah buka-pintu-Vault-untuk-Lucy
+00:11:43,833 --> 00:11:46,126
+Harganya lima koin.
 
 183
-00:23:10,041 --> 00:23:12,541
-tidak disukai dewan, jadi...
+00:11:46,208 --> 00:11:49,083
+[musik intens diputar]
 
 184
-00:23:13,333 --> 00:23:15,791
-kurasa aku bukan Penjaga Gerbang lagi.
+00:11:50,208 --> 00:11:52,583
+[bunyi gemerincing kapital]
 
 185
-00:23:17,458 --> 00:23:18,541
-Bukan masalah besar.
+00:11:54,751 --> 00:11:57,043
+Eh, bisakah Anda melakukannya untuk empat orang?
 
 186
-00:23:22,291 --> 00:23:24,833
-Aku hanya tidak yakin siapa diriku lagi.
+00:12:01,043 --> 00:12:02,626
+TIDAK.
 
 187
-00:23:27,625 --> 00:23:28,833
-Maaf, aku...
+00:12:18,668 --> 00:12:21,168
+[musik yang menarik diputar]
 
 188
-00:23:39,875 --> 00:23:42,041
-Norman, kau selanjutnya.
+00:12:26,793 --> 00:12:28,959
+Akan lebih mahal jika Anda melakukannya dengan cepat.
 
 189
-00:23:54,166 --> 00:23:55,208
-Tahu kenapa di sini?
+00:12:33,208 --> 00:12:34,793
+Terima kasih.
 
 190
-00:23:55,291 --> 00:23:57,041
-Karena bantu saudariku kabur.
+00:12:41,001 --> 00:12:43,458
+♪ ♪
 
 191
-00:23:57,125 --> 00:24:00,000
-Kau dan Chet menempatkan saudarimu
-dalam bahaya
+00:12:48,168 --> 00:12:50,168
+[obrolan tidak jelas]
 
 192
-00:24:00,083 --> 00:24:01,833
-dengan membantunya keluar.
+00:12:56,751 --> 00:12:58,376
+Nampan! [menggerutu]
 
 193
-00:24:01,916 --> 00:24:03,916
--Tingkat radiasi...
--Lebih buruk,
+00:13:02,418 --> 00:13:04,793
+Lepaskan baju zirah itu.
 
 194
-00:24:04,000 --> 00:24:05,875
-kau bisa buat kita terbunuh.
+00:13:06,918 --> 00:13:09,584
+[tertawa]
 
 195
-00:24:06,500 --> 00:24:08,333
-Apa yang memulai semua ini?
+00:13:09,668 --> 00:13:11,709
+Hajar dia habis-habisan.
 
 196
-00:24:08,416 --> 00:24:10,250
-Vault ini tak bisa ditembus.
+00:13:14,334 --> 00:13:16,251
+[dengkur]
 
 197
-00:24:10,333 --> 00:24:12,625
-Berarti penjarah itu masuk ke Vault 32
+00:13:39,543 --> 00:13:41,543
+Siapa cepat dia dapat.
 
 198
-00:24:12,708 --> 00:24:15,875
-karena beberapa orang bodoh
-membuka pintu ke permukaan.
+00:13:43,458 --> 00:13:44,751
+Tuanku.
 
 199
-00:24:16,375 --> 00:24:19,625
+00:13:51,126 --> 00:13:52,918
+[tertawa]
+
+200
+00:14:03,793 --> 00:14:06,459
+Ayo kita buka... Buka, buka!
+
+201
+00:14:06,543 --> 00:14:09,084
+Apa yang kau lakukan, dasar idiot sialan?!
+
+202
+00:14:09,168 --> 00:14:11,459
+Cara mengencangkannya adalah dengan memutar ke kanan, sedangkan cara melonggarkannya adalah dengan memutar ke kiri.
+
+203
+00:14:17,043 --> 00:14:19,043
+[Tom tertawa]
+
+204
+00:14:21,876 --> 00:14:24,626
+[musik energik diputar]
+
+205
+00:14:36,376 --> 00:14:38,668
+[Tom] Ah-ha! Jangan macam-macam denganku sekarang!
+
+206
+00:14:40,376 --> 00:14:42,293
+-[tawa]
+-[obrolan]
+
+207
+00:14:54,918 --> 00:14:56,918
+[♪ Johnny Cash: "So Doggone Lonesome"]
+
+208
+00:15:07,001 --> 00:15:11,001
+♪ Aku berusaha sebaik mungkin untuk menyembunyikan
+perasaan sedih ini ♪
+
+209
+00:15:11,084 --> 00:15:15,751
+♪ Aku mencoba berpura-pura bahwa
+tidak ada yang salah ♪
+
+210
+00:15:15,834 --> 00:15:19,543
+♪ Tapi mereka selalu bertanya
+tentangmu, sayang ♪
+
+211
+00:15:21,001 --> 00:15:23,959
+♪ Dan rasanya sangat menyakitkan bagi saya
+untuk memberi tahu mereka bahwa kau telah pergi ♪
+
+212
+00:15:24,043 --> 00:15:25,668
+[dengkur]
+
+213
+00:15:25,751 --> 00:15:29,084
+-♪ Kalau mereka tanya,
+kurasa aku akan menyangkal...
+-Hajar dia! [tertawa]
+
+214
+00:15:29,168 --> 00:15:31,334
+Hore! Baju zirahku yang keren banget!
+
+215
+00:15:31,418 --> 00:15:33,626
+[dengkur]
+
+216
+00:15:39,876 --> 00:15:42,208
+Hajar dia habis-habisan. Hajar dia habis-habisan. [tertawa]
+
+217
+00:15:46,126 --> 00:15:47,333
+[terkejut]
+
+218
+00:15:47,418 --> 00:15:48,918
+[geraman]
+
+219
+00:15:54,208 --> 00:15:56,376
+[teriakan]
+
+220
+00:16:04,293 --> 00:16:06,293
+[geraman]
+
+221
+00:16:11,209 --> 00:16:13,793
+[gemuruh di dekatnya]
+
+222
+00:16:21,959 --> 00:16:24,876
+Tidak! Tidak, tidak, tidak, tidak, tidak, tidak... [menggerutu]
+
+223
+00:16:35,708 --> 00:16:37,668
+[suara otomatis] Tidak perlu
+panik, warga sekalian.
+
+224
+00:16:37,751 --> 00:16:39,751
+Ini adalah pengiriman dari Brotherhood.
+
+225
+00:16:45,668 --> 00:16:48,333
+Tidak perlu panik, warga sekalian…
+
+226
+00:16:50,333 --> 00:16:53,083
+[musik intens diputar]
+
+227
+00:16:53,958 --> 00:16:55,708
+[geraman]
+
+228
+00:17:24,833 --> 00:17:26,751
+Ksatria Titus.
+
+229
+00:17:26,833 --> 00:17:28,793
+Saya Thaddeus.
+
+230
+00:17:30,251 --> 00:17:32,084
+Dan saya merasa terhormat berada di bawah tanggung jawab Anda.
+
+231
+00:17:34,334 --> 00:17:38,418
+Aku berjanji untuk melindungi dan melayanimu
+dengan cara apa pun yang kau anggap pantas.
+
+232
+00:17:41,876 --> 00:17:43,584
+Tuanku,
+
+233
+00:17:43,668 --> 00:17:45,959
+Apakah saya mengatakan sesuatu yang salah?
+
+234
+00:17:51,001 --> 00:17:52,626
+Saya tidak tahu apa yang telah saya lakukan sehingga menyinggung perasaan,
+
+235
+00:17:52,709 --> 00:17:54,293
+Tapi aku memohon ampunan!
+
+236
+00:17:54,376 --> 00:17:56,668
+Tolong. Tolong.
+
+237
+00:17:56,751 --> 00:17:58,376
+Tolong, tolong...
+
+238
+00:17:59,376 --> 00:18:00,543
+Ksatria Titus!
+
+239
+00:18:00,626 --> 00:18:03,334
+Kumohon! Aku akan melakukan apa saja!
+
+240
+00:18:03,418 --> 00:18:04,626
+[tertawa kecil]
+
+241
+00:18:04,709 --> 00:18:06,668
+[terdistorsi] Bangkitlah, pengawalku.
+
+242
+00:18:08,418 --> 00:18:10,293
+Dan bersihkan ini.
+
+243
+00:18:13,418 --> 00:18:15,584
+Tentu saja, Ksatria Titus.
+
+244
+00:18:19,334 --> 00:18:21,793
+Saya juga membawa perintah baru
+dari Pendeta Senior.
+
+245
+00:18:21,876 --> 00:18:24,209
+Uh, yang dengan rendah hati saya sampaikan.
+
+246
+00:18:25,293 --> 00:18:27,418
+Mm.
+
+247
+00:18:27,501 --> 00:18:30,168
+Kita bukan satu-satunya yang mencari
+peninggalan dari dunia lama ini.
+
+248
+00:18:30,251 --> 00:18:32,626
+Pendeta Senior berkata
+
+249
+00:18:32,709 --> 00:18:34,709
+siapa pun yang mencapai target
+
+250
+00:18:34,793 --> 00:18:36,626
+akan mengendalikan Tanah Gersang.
+
+251
+00:18:36,709 --> 00:18:38,334
+Dan, eh...
+
+252
+00:18:38,418 --> 00:18:40,751
+Kita harus membunuh siapa pun yang menghalangi jalan kita.
+
+253
+00:18:46,209 --> 00:18:48,209
+[Maximus] Mengerti.
+
+254
+00:18:58,418 --> 00:19:00,418
+[musik lembut diputar]
+
+255
+00:19:14,043 --> 00:19:16,043
+[tertawa kecil]
+
+256
+00:19:38,418 --> 00:19:40,418
+♪ ♪
+
+257
+00:20:00,959 --> 00:20:03,376
+Kamu suka rumput?
+
+258
+00:20:13,793 --> 00:20:15,001
+Hai.
+
+259
+00:20:15,084 --> 00:20:17,084
+[geraman rendah]
+
+260
+00:20:27,918 --> 00:20:29,959
+-[makhluk meraung]
+-[anak rusa menjerit]
+
+261
+00:20:38,126 --> 00:20:40,334
+[geraman rendah]
+
+262
+00:20:40,418 --> 00:20:43,168
+[meraung]
+
+263
+00:20:53,001 --> 00:20:55,251
+[percikan air]
+
+264
+00:21:07,209 --> 00:21:08,959
+[terengah-engah]
+
+265
+00:21:16,251 --> 00:21:19,126
+[Meteran rad mencapai puncaknya]
+
+266
+00:21:29,209 --> 00:21:31,209
+[suara kokang senjata]
+
+267
+00:21:41,959 --> 00:21:43,501
+Hah.
+
+268
+00:21:43,584 --> 00:21:45,543
+[menghembuskan napas]
+
+269
+00:21:45,626 --> 00:21:47,251
+Halo lagi.
+
+270
+00:21:50,751 --> 00:21:52,834
+Di mana letaknya?
+
+271
+00:21:52,918 --> 00:21:55,043
+-Kepalanya.
+-[merintih]
+
+272
+00:21:59,168 --> 00:22:00,584
+[CX404 menggonggong]
+
+273
+00:22:06,126 --> 00:22:07,126
+[menghembuskan napas]
+
+274
+00:22:07,209 --> 00:22:08,709
+TIDAK.
+
+275
+00:22:08,793 --> 00:22:10,876
+Oke, oke, saya tidak tahu.
+
+276
+00:22:10,959 --> 00:22:13,501
+Di mana letaknya, oke? Aku kehilangannya.
+
+277
+00:22:15,793 --> 00:22:17,793
+Aku kehilangan itu.
+
+278
+00:22:17,876 --> 00:22:19,668
+[tertawa]
+
+279
+00:22:20,709 --> 00:22:22,334
+Hah.
+
+280
+00:22:32,376 --> 00:22:34,626
+Hah.
+
+281
+00:22:36,626 --> 00:22:39,084
+Seorang Gulper mendapatkannya, ya?
+
+282
+00:22:44,418 --> 00:22:49,001
+-[♪ The Ink Spots: "Kita Akan Bertemu Lagi"]
+-♪ Kita akan bertemu lagi ♪
+
+283
+00:22:49,084 --> 00:22:50,668
+♪ Tidak tahu di mana...
+
+284
+00:22:50,751 --> 00:22:51,793
+[terisak-isak dari kejauhan]
+
+285
+00:22:51,876 --> 00:22:54,709
+♪ Tidak tahu kapan ♪
+
+286
+00:22:54,793 --> 00:22:58,918
+♪ Tapi aku tahu kita akan bertemu lagi ♪
+
+287
+00:22:59,001 --> 00:23:02,418
+♪ Suatu hari yang cerah...
+
+288
+00:23:02,501 --> 00:23:04,209
+Kamu baik-baik saja?
+
+289
+00:23:04,293 --> 00:23:07,334
+Ya. Saya akan dipindahkan tugas.
+
+290
+00:23:07,418 --> 00:23:10,001
+Seluruh kejadian "membuka pintu brankas
+untuk Lucy" itu
+
+291
+00:23:10,084 --> 00:23:12,626
+Hal itu tidak diterima dengan baik
+oleh Dewan, jadi...
+
+292
+00:23:12,709 --> 00:23:15,834
+Sepertinya aku bukan lagi penjaga gerbang.
+
+293
+00:23:17,334 --> 00:23:18,626
+Ini bukan masalah besar.
+
+294
+00:23:18,709 --> 00:23:21,501
+♪ Hingga langit biru
+mengusir awan gelap...
+
+295
+00:23:21,584 --> 00:23:24,668
+Aku benar-benar tidak yakin
+lagi siapa diriku sebenarnya.
+
+296
+00:23:27,584 --> 00:23:29,293
+Maaf aku...
+
+297
+00:23:29,376 --> 00:23:31,126
+♪ Bertemu lagi...
+
+298
+00:23:31,209 --> 00:23:32,376
+Mm.
+
+299
+00:23:32,459 --> 00:23:34,959
+♪ Tidak tahu di mana ♪
+
+300
+00:23:35,043 --> 00:23:37,376
+♪ Tidak tahu kapan...
+
+301
+00:23:37,459 --> 00:23:39,626
+[Chet menangis]
+
+302
+00:23:39,709 --> 00:23:42,084
+Norman, giliranmu selanjutnya.
+
+303
+00:23:42,168 --> 00:23:45,834
+♪ Suatu hari yang cerah ♪♪
+
+304
+00:23:48,501 --> 00:23:51,501
+[pintu geser menutup]
+
+305
+00:23:54,293 --> 00:23:55,543
+Kamu tahu kenapa kamu ada di sini?
+
+306
+00:23:55,626 --> 00:23:57,084
+Karena aku membantu adikku
+melarikan diri dari Brankas.
+
+307
+00:23:57,168 --> 00:24:00,084
+Melarikan diri? Kau dan Chet telah menempatkan adikmu
+dalam bahaya besar.
+
+308
+00:24:00,168 --> 00:24:01,834
+dengan membantunya keluar dari pintu brankas itu.
+
+309
+00:24:01,918 --> 00:24:03,959
+-Tingkat radiasi di sana saja sudah sangat tinggi--
+-Lebih buruk lagi,
+
+310
+00:24:04,043 --> 00:24:05,959
+Kau bisa saja membuat kita semua terbunuh.
+
+311
+00:24:06,043 --> 00:24:08,418
+Menurutmu apa yang memicu semua ini?
+
+312
+00:24:08,501 --> 00:24:10,334
+Ruang bawah tanah ini tidak dapat ditembus.
+
+313
+00:24:10,418 --> 00:24:12,626
+Artinya, para perampok itu
+hanya bisa masuk ke Vault 32.
+
+314
+00:24:12,709 --> 00:24:16,168
+karena ada orang bodoh
+yang membuka pintu ke permukaan.
+
+315
+00:24:16,251 --> 00:24:19,709
 Satu keputusan buruk
 yang membahayakan semua orang.
 
-200
-00:24:19,708 --> 00:24:21,791
-Bukan hanya Vault 32,
-
-201
-00:24:21,875 --> 00:24:24,041
-tetapi 33 dan 31 juga.
-
-202
-00:24:24,125 --> 00:24:25,541
-TIGA VAULT
-LEBIH KUAT BERSAMA
-
-203
-00:24:25,625 --> 00:24:28,708
-Aku bertelegram
-dengan Pengawas di Vault 31.
-
-204
-00:24:28,791 --> 00:24:31,250
-Syukurlah mereka tak terluka.
-
-205
-00:24:31,333 --> 00:24:35,291
-Namun, kau bisa menghancurkan
-sisa-sisa peradaban terakhir.
-
-206
-00:24:35,375 --> 00:24:36,666
-Itu ide Lucy.
-
-207
-00:24:36,750 --> 00:24:38,791
-Tak terpikir untuk menghentikannya?
-
-208
-00:24:38,875 --> 00:24:39,708
-Tidak.
-
-209
-00:24:40,791 --> 00:24:42,375
-Kami harus bagaimana denganmu?
-
-210
-00:24:43,625 --> 00:24:45,583
-Penurunan pangkat, kurasa.
-
-211
-00:24:49,000 --> 00:24:52,166
-Kau bekerja
-sebagai petugas kebersihan, tugas dapur.
-
-212
-00:24:52,250 --> 00:24:55,958
-Apa kau sadar bahwa tiap pekerjaan
-yang ditugaskan padamu,
-
-213
-00:24:56,041 --> 00:24:59,041
-performa kerjamu
-menunjukkan "kurang antusias"?
-
-214
-00:25:00,458 --> 00:25:02,041
-Tidak, tetapi terdengar akurat.
-
-215
-00:25:03,625 --> 00:25:08,083
-Kau sedang bekerja dengan komputer
-dan pemeliharaan informasi.
-
-216
-00:25:09,000 --> 00:25:10,000
-Apa kau menyukainya?
-
-217
-00:25:11,375 --> 00:25:12,375
-Aku kurang antusias.
-
-218
-00:25:16,750 --> 00:25:18,125
-Sulit, bukan?
-
-219
-00:25:19,000 --> 00:25:22,666
-Bagaimana kau menurunkan seseorang
-yang tak suka semua pekerjaan?
-
-220
-00:25:23,708 --> 00:25:25,083
-Kurasa begitu.
-
-221
-00:25:25,166 --> 00:25:28,708
-Aku hanya senang
-kita menghukum pelanggar aturan.
-
-222
-00:25:28,791 --> 00:25:31,208
-Apa hanya untuk penghuni atau pendatang
-
-223
-00:25:31,291 --> 00:25:32,750
-yang membunuh penghuni Vault?
-
-224
-00:25:40,250 --> 00:25:42,083
-Kalau dipikir lagi,
-
-225
-00:25:43,583 --> 00:25:46,000
-kami punya pekerjaan untukmu.
-
-226
-00:25:57,375 --> 00:26:03,000
-{\an8}PINTU TERBUKA
-
-227
-00:26:07,583 --> 00:26:08,916
-Bangun dan bersinar.
-
-228
-00:26:10,583 --> 00:26:13,041
-Makanan telah tiba.
-
-229
-00:26:16,083 --> 00:26:17,083
-Dan sama-sama.
-
-230
-00:26:21,416 --> 00:26:22,666
-Oke.
-
-231
-00:26:22,750 --> 00:26:25,750
--Ada alat makan, jadi...
--Akan kumakan jantungmu.
-
-232
-00:26:33,666 --> 00:26:35,583
-Akan kupecahkan kepalamu!
-
-233
-00:26:37,958 --> 00:26:39,500
--Ya!
--Ya!
-
-234
-00:26:47,125 --> 00:26:48,791
-Aku tak lihat ada apel, Pak.
-
-235
-00:26:48,875 --> 00:26:50,958
-Panjat lebih tinggi!
-
-236
-00:26:51,041 --> 00:26:51,875
-Oke.
-
-237
-00:26:52,625 --> 00:26:54,583
-Mungkin bukan pohon apel.
-
-238
-00:26:54,666 --> 00:26:55,875
-Selain itu...
-
-239
-00:26:56,458 --> 00:26:58,458
-Kurasa sudah mati.
-
-240
-00:26:59,333 --> 00:27:00,750
-Tetap mencari.
-
-241
-00:27:00,833 --> 00:27:02,750
-Demi kehormatanku, akan kutemukan...
-
-242
-00:27:02,833 --> 00:27:03,916
-Berengsek!
-
-243
-00:27:11,125 --> 00:27:13,125
-Pak. Maaf, Pak.
-
-244
-00:27:13,208 --> 00:27:15,208
-Aku tahu kau ingin apel.
-
-245
-00:27:16,291 --> 00:27:20,000
-Aku punya beberapa jatah jika kau lapar.
-
-246
-00:27:20,083 --> 00:27:21,166
-Aku tak lapar lagi.
-
-247
-00:27:22,000 --> 00:27:24,416
-Oke. Apa pun yang kau inginkan.
-
-248
-00:27:25,291 --> 00:27:26,791
-Kau adalah... Pak.
-
-249
-00:27:29,666 --> 00:27:31,750
-Aku harus mengambil artefak. Ayo.
-
-250
-00:27:32,458 --> 00:27:33,875
-Oke.
-
-251
-00:27:34,666 --> 00:27:36,000
-Jika temukan target,
-
-252
-00:27:36,666 --> 00:27:38,083
-harus perbaiki radiomu
-
-253
-00:27:38,166 --> 00:27:40,625
-sehingga bisa minta
-bala bantuan Persaudaraan.
-
-254
-00:27:42,041 --> 00:27:44,416
-Akan kuambil sendiri.
-
-255
-00:27:44,500 --> 00:27:47,583
-Paham. Aku tak pernah
-meragukan kemampuanmu.
-
-256
-00:27:57,375 --> 00:27:59,125
-Pria dari Enklave,
-
-257
-00:27:59,208 --> 00:28:01,708
-yang dicari semua orang, kau melihatnya?
-
-258
-00:28:01,791 --> 00:28:05,750
-Ya. Dia pergi dengan seorang gadis.
-
-259
-00:28:05,833 --> 00:28:06,666
-Cara lolos?
-
-260
-00:28:07,250 --> 00:28:10,000
-Aku dihadang. Ghoul mengintervensi.
-
-261
-00:28:10,083 --> 00:28:11,291
-Ghoul?
-
-262
-00:28:11,916 --> 00:28:13,541
-Menakutkan sekali.
-
-263
-00:28:13,625 --> 00:28:15,875
-Kutebak kaubunuh dia, tanpa pertanyaan.
-
-264
-00:28:15,958 --> 00:28:18,750
-"Kau seorang ghoul? Kau ghoul yang mati."
-
-265
-00:28:18,833 --> 00:28:19,833
-Tidak.
-
-266
-00:28:19,916 --> 00:28:22,291
-Jika temukan ghoul itu,
-kita temukan target.
-
-267
-00:28:22,375 --> 00:28:23,833
-Kau tinggalkan ghoul itu?
-
-268
-00:28:26,375 --> 00:28:27,250
-Ide bagus, Pak.
-
-269
-00:28:27,958 --> 00:28:29,958
-Kaum Terbiar tinggalkan jejak radiasi.
-
-270
-00:28:30,458 --> 00:28:32,083
-Dengan membiarkan ghoul hidup,
-
-271
-00:28:32,166 --> 00:28:36,625
-kau bisa melacak keberadaan sasaran.
-
-272
-00:28:39,166 --> 00:28:41,291
-Ya, benar. Aku tahu itu.
-
-273
-00:28:43,666 --> 00:28:45,666
-Aku punya jejak. Ya.
-
-274
-00:28:46,541 --> 00:28:48,125
-Bagus, Pak.
-
-275
-00:28:48,208 --> 00:28:50,708
-Lewat sini. Kemuliaan menanti!
-
-276
-00:28:52,916 --> 00:28:53,958
-Ya.
-
-277
-00:29:04,666 --> 00:29:05,875
-Kau pikir ini dia?
-
-278
-00:29:07,583 --> 00:29:09,083
-Sulit untuk tahu.
-
-279
-00:29:09,166 --> 00:29:11,000
-Tunjukkan ilustrasinya.
-
-280
-00:29:15,291 --> 00:29:16,375
-Ya.
-
-281
-00:29:17,166 --> 00:29:19,000
-Ya, itu pasti dia.
-
-282
-00:29:19,750 --> 00:29:22,083
-Pikir kita harus bawa tubuhnya kembali?
-
-283
-00:29:22,166 --> 00:29:23,375
-Tidak.
-
-284
-00:29:23,458 --> 00:29:25,833
-Jika tinggalkan tubuh, pasti tak berharga.
-
-285
-00:29:25,916 --> 00:29:28,666
-Kepalanya yang berharga.
-Perlu menemukannya.
-
-286
-00:29:28,750 --> 00:29:29,791
-Ya. Pintar.
-
-287
-00:29:29,875 --> 00:29:32,000
-Menurutmu siapa yang lakukan ini?
-
-288
-00:29:32,083 --> 00:29:34,666
-Ghoul. Tentu saja.
-
-289
-00:29:35,666 --> 00:29:36,500
-Ghoul.
-
-290
-00:29:37,125 --> 00:29:40,083
-Suatu hari
-Persaudaraan akan memberantas mereka.
-
-291
-00:29:40,708 --> 00:29:43,083
-Hal seperti ini? Takkan terjadi lagi.
-
-292
-00:29:45,041 --> 00:29:48,750
-Jadi, kupikir ghoul itu akan
-
-293
-00:29:48,833 --> 00:29:51,916
-seharusnya... yah...
-
-294
-00:29:52,708 --> 00:29:54,000
-Ya, pasti di...
-
-295
-00:29:56,708 --> 00:29:59,375
-Ya, di sana. Pasti daerah sana.
-
-296
-00:29:59,958 --> 00:30:01,250
-Ada jejak.
-
-297
-00:30:18,833 --> 00:30:20,166
-Berhenti, tolong.
-
-298
-00:30:22,125 --> 00:30:25,041
-Ayahku Pengawas. Dia dibawa oleh penjarah.
-
-299
-00:30:25,125 --> 00:30:26,875
-Aku butuh kepalanya.
-
-300
-00:30:26,958 --> 00:30:29,625
-Bantu aku temukan,
-dia akan lakukan apa pun.
-
-301
-00:30:47,750 --> 00:30:49,000
-Berhenti!
-
-302
-00:30:49,083 --> 00:30:51,625
-Berhenti. Penyiksaan itu salah.
-
-303
-00:30:53,291 --> 00:30:54,500
-Kau tahu,
-
-304
-00:30:55,541 --> 00:30:59,375
-orang-orang dahulu
-melakukan hal yang disebut studi.
-
-305
-00:31:00,000 --> 00:31:03,333
-Setiap membuka koran
-pasti ada tentang salah satu studi.
-
-306
-00:31:03,416 --> 00:31:06,458
-Salah satu studi dimuat
-
-307
-00:31:06,541 --> 00:31:10,083
-dan dikatakan bahwa menyiksa seseorang
-
-308
-00:31:10,166 --> 00:31:11,333
-tak berguna.
-
-309
-00:31:25,666 --> 00:31:29,541
-Masuk akal.
-Maksudku, seseorang menyakitiku,
-
-310
-00:31:29,625 --> 00:31:31,958
-aku takkan mau membantunya.
-
-311
-00:31:32,041 --> 00:31:35,583
-Namun, praktik penyiksaan
-gagal lenyap dari Bumi.
-
-312
-00:31:36,416 --> 00:31:37,666
-Nyatanya,
-
-313
-00:31:38,541 --> 00:31:41,250
-seiring berjalannya waktu, kuperhatikan
-
-314
-00:31:42,000 --> 00:31:43,166
-adanya kenaikan
-
-315
-00:31:45,583 --> 00:31:48,375
-jumlah penyiksaan di seluruh tempat.
-
 316
-00:31:48,875 --> 00:31:51,000
-Pak, tolong. Aku butuh kepalanya.
+00:24:19,793 --> 00:24:25,001
+Bukan hanya Vault 32, tetapi juga 33 dan 31.
 
 317
-00:31:51,083 --> 00:31:53,583
-Hanya itu cara mendapat ayahku kembali.
+00:24:25,084 --> 00:24:28,709
+Saya sudah berkirim telegram dengan Pengawas
+di Vault 31.
 
 318
-00:31:53,666 --> 00:31:55,083
-Poinku adalah,
+00:24:28,793 --> 00:24:31,293
+Syukurlah mereka tidak terluka.
 
 319
-00:31:56,458 --> 00:31:58,541
-jika kau bertanya padaku, studi itu,
+00:24:31,376 --> 00:24:35,376
+Tapi kau bisa saja menghancurkan
+sisa-sisa peradaban terakhir.
 
 320
-00:31:58,625 --> 00:31:59,958
-mereka benar.
+00:24:35,459 --> 00:24:36,834
+Itu ide Lucy.
 
 321
-00:32:00,750 --> 00:32:03,083
-Menyiksa seseorang tak berguna.
+00:24:36,918 --> 00:24:38,751
+[Woody] Dan kau tidak berpikir
+untuk setidaknya mencoba menghentikannya?
 
 322
-00:32:03,166 --> 00:32:06,625
-Lalu kenapa melakukan ini?
+00:24:38,834 --> 00:24:39,793
+TIDAK.
 
 323
-00:32:07,333 --> 00:32:09,750
-Aku tak menyiksamu, Sayang,
+00:24:40,834 --> 00:24:42,459
+Apa yang akan kita lakukan denganmu?
 
 324
-00:32:10,541 --> 00:32:11,750
-kau menjadi umpan.
+00:24:43,668 --> 00:24:45,668
+Hukum aku dengan penurunan pangkat, kurasa.
 
 325
-00:34:15,666 --> 00:34:16,833
-Keparat!
+00:24:45,751 --> 00:24:47,168
+[menghela napas]
 
 326
-00:34:18,291 --> 00:34:19,708
-Aku minta maaf.
+00:24:48,876 --> 00:24:52,251
+Anda pernah bekerja sebagai petugas kebersihan.
+Anda pernah bertugas di dapur.
 
 327
-00:34:19,791 --> 00:34:23,208
-Seharusnya kubiarkan kau
-mengumpankanku di sungai beracun?
+00:24:52,334 --> 00:24:55,876
+Apakah Anda menyadari bahwa, di setiap pekerjaan
+yang pernah Anda emban,
 
 328
-00:34:28,041 --> 00:34:29,041
-Berengsek!
+00:24:55,959 --> 00:24:59,126
+Penilaian kinerja Anda adalah
+"kurang antusias"?
 
 329
-00:34:29,125 --> 00:34:30,875
-Tindakanmu ini tak benar.
+00:25:00,459 --> 00:25:02,126
+Tidak, tapi kedengarannya akurat.
 
 330
-00:34:30,958 --> 00:34:32,541
-Ya, kenapa begitu?
+00:25:03,584 --> 00:25:06,543
+Saat ini Anda sedang bekerja dengan komputer.
 
 331
-00:34:34,500 --> 00:34:36,166
-Karena Aturan Emas.
+00:25:06,626 --> 00:25:08,793
+dan Pemeliharaan Informasi.
 
 332
-00:34:37,750 --> 00:34:40,375
-"Lakukan pada orang lain
-seperti untuk diri sendiri."
+00:25:08,876 --> 00:25:10,084
+Bagaimana menurutmu?
 
 333
-00:34:43,500 --> 00:34:45,625
-Para gulper itu mencerna dengan lambat.
+00:25:11,293 --> 00:25:12,959
+Saya kurang antusias.
 
 334
-00:34:46,500 --> 00:34:47,500
-Kau punya waktu.
-
-335
-00:34:56,625 --> 00:34:59,375
-Tidak. Berhenti.
-
-336
-00:35:03,750 --> 00:35:05,208
-Ke mana kita pergi?
-
-337
-00:35:05,833 --> 00:35:08,041
-Kepalanya? Aku butuh untuk ayahku.
-
-338
-00:35:08,125 --> 00:35:10,375
-Tanah Terbiar punya Aturan Emas sendiri.
-
-339
-00:35:10,458 --> 00:35:11,541
-Apa itu?
-
-340
-00:35:11,625 --> 00:35:15,208
-Kau akan teralihkan
-oleh omong kosong setiap saat.
-
-341
-00:35:16,458 --> 00:35:17,666
-Bagaimana anjingnya?
-
-342
-00:35:18,250 --> 00:35:19,375
-Dia bukan milikku.
-
-343
-00:35:28,958 --> 00:35:30,583
-MEREK YUMYUM
-TELUR ISI
-
-344
-00:35:34,750 --> 00:35:37,125
-Maaf, aku lalai dalam tugasku.
-
-345
-00:35:39,958 --> 00:35:41,166
-Apa yang kau lakukan?
-
-346
-00:35:42,125 --> 00:35:44,833
-Mengisi ulang kantung airmu
-agar tetap terhidrasi.
-
-347
-00:35:46,458 --> 00:35:47,625
-Benar.
-
-348
-00:35:53,041 --> 00:35:55,041
-Lebih cepat jika kau duduk.
-
-349
-00:35:59,041 --> 00:36:03,750
-Kau telah melihat banyak hal?
-Menjadi kesatria?
-
-350
-00:36:03,833 --> 00:36:05,541
-Sudah lihat beberapa hal.
-
-351
-00:36:05,625 --> 00:36:07,541
-Aku dibesarkan di peternakan lalat.
-
-352
-00:36:07,625 --> 00:36:10,416
-Aku memproduksi kotoran,
-jadi mereka beri makan,
-
-353
-00:36:10,500 --> 00:36:13,333
-dan mereka memberi makan
-kotoran kami pada lalat,
-
-354
-00:36:13,416 --> 00:36:15,833
-memulsakan itu dan jual sebagai protein.
-
-355
-00:36:15,916 --> 00:36:17,416
-Itu sebabnya aku gendut.
-
-356
-00:36:21,250 --> 00:36:24,333
-Jadi, mantan pengawalmu,
-
-357
-00:36:24,416 --> 00:36:25,833
-bagaimana dia mati?
-
-358
-00:36:27,208 --> 00:36:28,375
-Kau kenal dia?
-
-359
-00:36:29,375 --> 00:36:30,541
-Ya, aku kenal.
-
-360
-00:36:31,375 --> 00:36:32,791
-Katakan sesuatu tentangnya.
-
-361
-00:36:32,875 --> 00:36:34,041
-Dia...
-
-362
-00:36:34,875 --> 00:36:35,958
-Dia anak baik.
-
-363
-00:36:38,708 --> 00:36:40,416
-Katakan hal negatif tentangnya.
-
-364
-00:36:41,000 --> 00:36:42,000
-Yah...
-
-365
-00:36:42,833 --> 00:36:45,208
-Dia mati. Entah, rasanya aneh.
-
-366
-00:36:46,208 --> 00:36:47,500
-Itu perintah.
-
-367
-00:36:47,583 --> 00:36:48,666
-Oke.
-
-368
-00:36:50,875 --> 00:36:54,708
-Sejujurnya, aku dan teman-temanku dulu
-cukup keras padanya.
-
-369
-00:36:55,458 --> 00:36:57,541
-Seperti, secara teratur menghajarnya.
-
-370
-00:36:58,041 --> 00:37:00,458
-Bukan masalah pribadi, hanya...
-
-371
-00:37:03,208 --> 00:37:04,958
-Kau tahu, di pangkalan,
-
-372
-00:37:05,041 --> 00:37:08,375
-mereka biasa memukuliku sepanjang waktu.
-
-373
-00:37:10,000 --> 00:37:11,916
-Pengiriman rekrutan baru masuk
-
-374
-00:37:12,000 --> 00:37:14,666
-dan salah satunya Maximus.
-
-375
-00:37:14,750 --> 00:37:16,625
-Jadi aku punya ide lucu.
-
-376
-00:37:16,708 --> 00:37:19,291
-Bagaimana jika kita pukuli orang ini saja?
-
-377
-00:37:19,375 --> 00:37:20,541
-Dan itu berhasil.
-
-378
-00:37:21,208 --> 00:37:24,041
-Ya, aku sangat populer. Menyenangkan.
-
-379
-00:37:24,125 --> 00:37:27,208
-Kuharap dia hidup lama
-untuk temukan orang lain.
-
-380
-00:37:27,291 --> 00:37:28,208
-Sepertinya adil.
-
-381
-00:37:29,416 --> 00:37:31,916
-Kusadari orang mati sepanjang waktu.
-
-382
-00:37:32,000 --> 00:37:34,333
-Hukum Tanah Terbiar. Siapa yang peduli?
-
-383
-00:37:35,958 --> 00:37:37,041
-Namun, tetap saja.
-
-384
-00:37:38,583 --> 00:37:39,416
-Tidak enak.
-
-385
-00:37:41,833 --> 00:37:43,416
-Jangan merasa buruk.
-
-386
-00:37:44,083 --> 00:37:47,541
-Seperti yang kau katakan,
-hukum Tanah Terbiar.
-
-387
-00:37:50,375 --> 00:37:52,666
-Ayo pergi. Kita kehilangan sinar matahari.
-
-388
-00:37:52,750 --> 00:37:53,750
+00:25:14,001 --> 00:25:15,126
 Ya.
 
+335
+00:25:16,751 --> 00:25:18,959
+Ini sebuah dilema, bukan?
+
+336
+00:25:19,043 --> 00:25:22,751
+Bagaimana Anda menurunkan pangkat seseorang yang sama-sama
+tidak menyukai setiap pekerjaan yang pernah dia lakukan?
+
+337
+00:25:23,918 --> 00:25:25,209
+Kurasa memang begitu.
+
+338
+00:25:25,293 --> 00:25:28,376
+Saya senang mendengar bahwa kita menghukum
+orang-orang di sini karena melanggar aturan.
+
+339
+00:25:28,459 --> 00:25:31,126
+Apakah itu hanya untuk penghuni bunker,
+atau untuk orang-orang yang turun ke sini?
+
+340
+00:25:31,209 --> 00:25:33,043
+dan membunuh penghuni ruang bawah tanah?
+
+341
+00:25:33,126 --> 00:25:35,584
+[musik tegang dimainkan]
+
+342
+00:25:40,168 --> 00:25:43,251
+Sekarang setelah kupikir-pikir,
+
+343
+00:25:43,334 --> 00:25:46,001
+Ternyata kami punya pekerjaan untukmu.
+
+344
+00:25:50,376 --> 00:25:52,959
+-[♪ LaVern Baker: "Tweedlee Dee"]
+-♪ Tweedlee dee, tweedlee dee ♪
+
+345
+00:25:53,043 --> 00:25:54,209
+♪ Tweedlee dee...
+
+346
+00:25:54,293 --> 00:25:56,334
+[bunyi bel]
+
+347
+00:25:56,418 --> 00:25:59,668
+♪ Tweedlee tweedlee tweedlee dee ♪
+
+348
+00:26:01,959 --> 00:26:06,376
+♪ Aku sangat bahagia...
+
+349
+00:26:07,626 --> 00:26:09,001
+Selamat pagi semuanya.
+
+350
+00:26:09,084 --> 00:26:10,168
+Ooh.
+
+351
+00:26:10,251 --> 00:26:12,418
+[Marianne] Makanan ringan pesanan Anda
+telah tiba.
+
+352
+00:26:14,084 --> 00:26:17,168
+-[Tahanan] Ayo. Cepatlah.
+-[Marianne] Dan sama-sama.
+
+353
+00:26:20,959 --> 00:26:23,126
+-[teriakan tahanan]
+-Oke.
+
+354
+00:26:23,209 --> 00:26:25,918
+-Ada sebuah alat--
+-[narapidana] Aku akan memakan
+jantungmu!
+
+355
+00:26:26,001 --> 00:26:30,084
+♪ Tweedlee, tweedlee, tweedlee dot ♪
+
+356
+00:26:31,334 --> 00:26:32,293
+[narapidana menggeram]
+
+357
+00:26:32,376 --> 00:26:36,418
+-♪ Tweedlee dee, tweedlee dee ♪
+-Aku akan menghancurkan kepalamu!
+
+358
+00:26:36,501 --> 00:26:37,918
+Hore!
+
+359
+00:26:38,001 --> 00:26:42,168
+♪ Serahkan, serahkan,
+berikan cintamu padaku ♪♪
+
+360
+00:26:47,251 --> 00:26:48,959
+[Thaddeus] Saya tidak melihat apel, Tuan.
+
+361
+00:26:49,043 --> 00:26:51,543
+[Maximus] [terdistorsi] Lalu panjatlah lebih tinggi.
+
+362
+00:26:51,626 --> 00:26:54,626
+Ini—ini mungkin bukan pohon apel.
+
+363
+00:26:54,709 --> 00:26:55,959
+Selain itu, eh...
+
+364
+00:26:56,043 --> 00:26:59,209
+Saya rasa, eh, sudah mati.
+
+365
+00:26:59,293 --> 00:27:00,793
+[Maximus] Teruslah mencari.
+
+366
+00:27:00,876 --> 00:27:02,834
+Demi kehormatan saya, Tuan, saya akan menemukan Anda--
+
+367
+00:27:02,918 --> 00:27:04,459
+Sial!
+
+368
+00:27:04,543 --> 00:27:06,543
+[rintihan]
+
+369
+00:27:09,834 --> 00:27:13,209
+-[Maximus terkekeh]
+-Eh, eh, maaf. Mohon maaf, Pak.
+
+370
+00:27:13,293 --> 00:27:15,376
+Aku tahu kamu menginginkan apel.
+
+371
+00:27:15,459 --> 00:27:20,084
+Eh, eh, aku punya beberapa ransum
+kalau kamu lapar.
+
+372
+00:27:20,168 --> 00:27:21,251
+Aku sudah tidak lapar lagi.
+
+373
+00:27:21,334 --> 00:27:24,293
+Uh, oke, ya. Terserah kamu.
+
+374
+00:27:24,376 --> 00:27:26,876
+Eh, Anda adalah Tuan.
+
+375
+00:27:29,334 --> 00:27:31,834
+Saya harus mengambil sebuah artefak. Mari kita pergi.
+
+376
+00:27:31,918 --> 00:27:34,126
+[mengerang] Oke.
+
+377
+00:27:34,209 --> 00:27:36,084
+Uh, jika kita menemukan targetnya,
+
+378
+00:27:36,168 --> 00:27:37,876
+kita harus memperbaiki radio Anda
+
+379
+00:27:37,959 --> 00:27:40,709
+jadi kita bisa meminta Persaudaraan
+untuk mengirimkan bala bantuan.
+
+380
+00:27:42,084 --> 00:27:44,501
+Saya akan mengambilnya sendiri.
+
+381
+00:27:44,584 --> 00:27:46,251
+Mengerti. Mengerti.
+
+382
+00:27:46,334 --> 00:27:48,251
+Aku tidak pernah meragukan kemampuanmu untuk melakukannya.
+
+383
+00:27:55,251 --> 00:27:57,376
+[menegang]
+
+384
+00:27:57,459 --> 00:28:00,793
+Pria dari Enklave,
+pria yang dicari semua orang,
+
+385
+00:28:00,876 --> 00:28:02,043
+Kamu melihatnya?
+
+386
+00:28:02,126 --> 00:28:04,501
+Aku melakukannya. Dia pergi bersama seorang gadis.
+
+387
+00:28:04,584 --> 00:28:06,751
+-Seorang wanita.
+-Bagaimana mereka bisa lolos?
+
+388
+00:28:06,834 --> 00:28:10,084
+Aku disergap. Sesosok hantu ikut campur.
+
 389
-00:38:03,208 --> 00:38:04,625
-Aku datang.
+00:28:10,168 --> 00:28:13,626
+Hantu?! Huh.
+Makhluk-makhluk itu menakutkan sekali.
 
 390
-00:38:09,875 --> 00:38:13,833
-<i>Bisa nilai orang dengan cara mereka
-memperlakukan musuh.</i>
+00:28:13,709 --> 00:28:15,459
+Aku yakin kau langsung membunuhnya begitu melihatnya,
+tanpa bertanya apa pun.
 
 391
-00:38:13,916 --> 00:38:17,375
-Di sinilah kita dengan 16 individu kejam,
+00:28:15,543 --> 00:28:16,918
+"Oh, jadi kau hantu?"
 
 392
-00:38:17,458 --> 00:38:20,916
-dipenjara di ruang baca kita
-yang digunakan kembali.
+00:28:17,001 --> 00:28:19,334
+"Kau hantu yang sudah mati."
+-Bukan.
 
 393
-00:38:21,000 --> 00:38:24,375
-Dilema etis
-yang tak pernah kita tangani sebelumnya.
+00:28:19,418 --> 00:28:22,376
+Jika kita menemukan hantu itu, kita akan menemukan targetnya.
 
 394
-00:38:24,458 --> 00:38:27,416
-Menurutku ini lebih seperti peluang etis
+00:28:22,459 --> 00:28:24,334
+Kau membiarkan hantu itu hidup-hidup?
 
 395
-00:38:27,500 --> 00:38:30,541
-untuk tunjukkan penghuni permukaan
-dan satu sama lain
+00:28:26,084 --> 00:28:27,334
+Ide bagus, Pak.
 
 396
-00:38:30,625 --> 00:38:34,166
-apa yang dimaksud dengan membangun dunia
-yang lebih baik.
+00:28:27,418 --> 00:28:30,043
+Semua penghuni gurun pasca-apokaliptik meninggalkan jejak radiasi.
 
 397
-00:38:34,250 --> 00:38:37,250
-Terima kasih, Reg.
-Interpretasi yang positif.
+00:28:30,126 --> 00:28:33,126
+Dengan membiarkan hantu itu hidup,
+Anda telah memungkinkan hal itu terjadi.
 
 398
-00:38:37,333 --> 00:38:40,875
-Bukan interpretasi positif untukku.
-Itu kebenaran.
+00:28:33,209 --> 00:28:36,709
+untuk melacak keberadaan…
+target.
 
 399
-00:38:40,958 --> 00:38:41,958
-Oke.
+00:28:38,293 --> 00:28:42,126
+Ya, benar. Saya tahu itu.
 
 400
-00:38:42,041 --> 00:38:46,375
-Faktanya tetap, perlu putuskan apa
-yang harus dilakukan pada tahanan ini.
+00:28:42,209 --> 00:28:43,376
+[Radometer menunjukkan puncaknya dengan cepat]
 
 401
-00:38:46,458 --> 00:38:49,875
-Dan itu harus keputusan
-yang dibuat secara kolektif.
+00:28:43,459 --> 00:28:45,251
+Saya mendapatkan jejak.
 
 402
-00:38:49,958 --> 00:38:53,166
-Dengan cara yang sesuai
-dengan nilai-nilai bersama kita.
+00:28:45,334 --> 00:28:47,501
+Ya. Bagus sekali, Pak.
 
 403
-00:38:53,250 --> 00:38:54,708
-Ya, Baiklah.
+00:28:47,584 --> 00:28:50,626
+Lewat sini. Kemuliaan menanti!
 
 404
-00:38:57,333 --> 00:39:01,916
-Kurasa percakapan ini
-akan mendapat manfaat dari ide aktual.
+00:28:53,168 --> 00:28:54,834
+Oh, ya.
 
 405
-00:39:02,583 --> 00:39:03,875
-Kau tahu?
+00:28:54,918 --> 00:28:56,918
+[musik dramatis dimainkan]
 
 406
-00:39:04,875 --> 00:39:07,541
-Pria muda
-yang diinterogasi Woody pagi ini,
+00:29:04,501 --> 00:29:05,959
+Apakah menurutmu ini dia?
 
 407
-00:39:07,625 --> 00:39:09,208
-meninggalkan kesan padaku.
+00:29:07,501 --> 00:29:09,168
+[Maximus] Sulit untuk mengatakannya.
 
 408
-00:39:09,291 --> 00:39:11,875
-Dia pria yang menunjukkan anusnya.
+00:29:09,251 --> 00:29:11,501
+Tunjukkan ilustrasinya kepada saya.
 
 409
-00:39:11,958 --> 00:39:15,666
-Ya, tetapi yang kumaksud
-adalah keinginan untuk komunikasi.
+00:29:14,626 --> 00:29:17,084
+Oh, ya.
 
 410
-00:39:15,750 --> 00:39:18,416
-Untuk menjangkau lintas budaya.
+00:29:17,168 --> 00:29:19,084
+Ya, itu—itu pasti dia.
 
 411
-00:39:18,500 --> 00:39:20,458
-Itu percikan yang bisa kita kerjakan
+00:29:19,168 --> 00:29:21,834
+Menurutmu, sebaiknya kita
+bawa kembali jenazahnya?
 
 412
-00:39:20,541 --> 00:39:22,916
-untuk ciptakan warga negara yang hebat.
+00:29:21,918 --> 00:29:23,459
+TIDAK.
 
 413
-00:39:23,000 --> 00:39:25,083
-Mengingat jumlah kita yang berkurang,
+00:29:23,543 --> 00:29:25,918
+Jika mereka meninggalkan tubuh itu,
+pasti tubuh itu tidak berharga.
 
 414
-00:39:25,166 --> 00:39:29,000
-solusi paling etis
-adalah rehabilitasi para tahanan
+00:29:26,001 --> 00:29:28,793
+Yang berharga adalah kepalanya.
+Kita perlu menemukannya.
 
 415
-00:39:29,083 --> 00:39:31,458
-dan integrasi ke dalam masyarakat Vault.
+00:29:28,876 --> 00:29:30,376
+[Thaddeus] Oh, ya, pintar.
 
 416
-00:39:34,250 --> 00:39:37,541
-Lebih jelas, ini bukan proses
-yang terjadi dalam semalam.
+00:29:30,459 --> 00:29:31,793
+Menurutmu siapa yang melakukan ini,
+gadis itu atau si hantu?
 
 417
-00:39:38,750 --> 00:39:42,916
-Berdasarkan yang kulihat pagi ini,
-mungkin bertahun-tahun.
+00:29:31,876 --> 00:29:35,334
+Hantu itu. Pasti.
 
 418
-00:39:43,583 --> 00:39:47,083
--Namun...
--Namun, tak ada yang tak bisa kita lakukan
+00:29:35,418 --> 00:29:36,584
+Hantu.
 
 419
-00:39:47,166 --> 00:39:48,708
-ketika bertekad untuk itu.
+00:29:36,668 --> 00:29:40,126
+Suatu hari nanti Persaudaraan akan membasmi
+setiap orang aneh itu sampai tuntas.
 
 420
-00:39:48,791 --> 00:39:50,000
-Ya!
+00:29:40,209 --> 00:29:43,501
+Hal seperti ini tidak akan pernah
+terjadi lagi.
 
 421
-00:39:52,875 --> 00:39:55,125
-Bisa mengajari penjarah Shakespeare
+00:29:44,834 --> 00:29:48,834
+Oke, jadi menurutku hantu itu mungkin
 
 422
-00:39:55,208 --> 00:39:57,208
-dan saat mereka siap, Marlowe.
+00:29:48,918 --> 00:29:52,001
+Seharusnya, menurutku, eh, ya...
 
 423
-00:39:57,291 --> 00:39:58,750
-Tak ingin jadi tak peka,
+00:29:52,084 --> 00:29:54,959
+Ya, pasti ini, um--
 
 424
-00:39:58,833 --> 00:40:01,875
-tetapi kurasa Shakespeare
-terlalu sulit untuk mereka.
+00:29:56,834 --> 00:30:00,001
+Ya, ke arah sana.
+Pasti—pasti ke arah sana.
 
 425
-00:40:01,958 --> 00:40:04,000
-Ingin mulai dengan kerangka moral.
+00:30:00,084 --> 00:30:02,084
+Ada jejaknya. [tertawa kecil]
 
 426
-00:40:04,083 --> 00:40:06,375
-Kant, Mill, dan seterusnya.
+00:30:03,834 --> 00:30:05,834
+[musik yang menarik diputar]
 
 427
-00:40:06,458 --> 00:40:08,875
-Aku ingin mengajar kalkulus pengantar.
+00:30:12,584 --> 00:30:14,501
+[Suara gonggongan CX404 dari kejauhan]
 
 428
-00:40:10,541 --> 00:40:13,041
-Ada yang ingin kau katakan, Norm?
+00:30:18,501 --> 00:30:20,209
+Tolong berhenti!
 
 429
-00:40:18,958 --> 00:40:21,375
-Kurasa bukan tugas kita membantu mereka.
+00:30:21,793 --> 00:30:23,918
+Ayahku, dia seorang Pengawas.
 
 430
-00:40:21,458 --> 00:40:23,583
--Mereka pembunuh.
--Mereka tak paham.
+00:30:24,001 --> 00:30:26,876
+Dia diculik oleh perampok,
+dan aku butuh kepalanya untuk mendapatkannya kembali.
 
 431
-00:40:23,666 --> 00:40:26,916
-Dan bagaimana mereka bertahan
-tanpa pendidikan formal?
+00:30:26,959 --> 00:30:29,709
+Jika kau membantuku menemukannya,
+dia akan melakukan apa pun yang kau inginkan.
 
 432
-00:40:27,000 --> 00:40:28,250
-Norm, Sobat,
+00:30:29,793 --> 00:30:30,751
+[berteriak]
 
 433
-00:40:28,833 --> 00:40:31,458
-kebenarannya, mereka tak bisa dibebaskan.
+00:30:32,376 --> 00:30:33,793
+[teriakan teredam]
 
 434
-00:40:33,666 --> 00:40:36,166
-Mereka tahu banyak tentang keamanan Vault.
+00:30:37,709 --> 00:30:40,418
+[CX404 terus menggonggong]
 
 435
-00:40:37,375 --> 00:40:39,000
-Jadi, apa yang kau usulkan?
+00:30:44,293 --> 00:30:47,251
+[batuk, terengah-engah]
 
 436
-00:40:41,291 --> 00:40:43,083
-Bisa lakukan yang mereka lakukan.
+00:30:47,334 --> 00:30:49,834
+Berhenti. Berhenti!
 
 437
-00:40:43,791 --> 00:40:45,791
--Astaga.
--Astaga, Norm.
+00:30:49,918 --> 00:30:51,709
+Penyiksaan itu salah.
 
 438
-00:40:47,375 --> 00:40:50,875
-Norm Muda baru saja
-mengungkapkan perasaan.
+00:30:51,793 --> 00:30:53,126
+[Lucy batuk]
 
 439
-00:40:50,958 --> 00:40:53,750
-Aku tahu. Aku marah, kita semua begitu.
+00:30:53,209 --> 00:30:56,793
+Anda tahu, mereka dulu melakukan hal-hal seperti ini.
 
 440
-00:40:53,833 --> 00:40:58,208
-Namun, kupikir kau setuju
-bahwa membunuh tahanan kita
+00:30:56,876 --> 00:30:59,459
+disebut "studi."
 
 441
-00:40:58,291 --> 00:41:01,708
-tak dalam pertimbangan serius.
+00:30:59,543 --> 00:31:01,251
+Wah, kamu bahkan tidak bisa membuka koran.
 
 442
-00:41:02,291 --> 00:41:03,208
-Dengar.
+00:31:01,334 --> 00:31:04,043
+tanpa membaca
+satu atau dua penelitian tertentu.
 
 443
-00:41:03,875 --> 00:41:05,500
-Maaf. Kau benar.
+00:31:04,126 --> 00:31:06,543
+-[Radiometer menunjukkan puncak dengan cepat]
+-Pokoknya, ada satu penelitian khusus
+yang keluar,
 
 444
-00:41:06,083 --> 00:41:08,375
-Tak bermaksud mempertanyakanmu, Pengawas.
+00:31:06,626 --> 00:31:11,418
+dan dikatakan bahwa menyiksa seseorang
+tidak ada gunanya.
 
 445
-00:41:08,458 --> 00:41:09,875
--Terima kasih.
--Terima kasih.
+00:31:11,501 --> 00:31:13,084
+[Lucy berteriak]
 
 446
-00:41:11,416 --> 00:41:13,375
-Baiklah, Tuan-tuan?
+00:31:13,168 --> 00:31:15,001
+[erangan teredam]
 
 447
-00:41:13,958 --> 00:41:14,791
-Tuan-tuan.
+00:31:21,293 --> 00:31:23,751
+[terengah-engah dan tersedak]
 
 448
-00:41:15,333 --> 00:41:17,166
-Bisakah bicara denganmu sebentar?
+00:31:25,584 --> 00:31:27,334
+Itu masuk akal.
 
 449
-00:41:17,250 --> 00:41:18,500
-Tentang cip air.
+00:31:27,418 --> 00:31:29,459
+Maksudku, seorang pria menyakitiku,
 
 450
-00:41:19,500 --> 00:41:20,541
-Silakan.
+00:31:29,543 --> 00:31:31,793
+Aku tidak ingin berbuat baik padanya.
 
 451
-00:41:23,583 --> 00:41:27,666
-Pengawas MacLean lebih suka
-mendiskusikannya secara pribadi,
+00:31:31,876 --> 00:31:35,668
+Namun praktik penyiksaan
+tetap tidak lenyap dari muka bumi ini.
 
 452
-00:41:27,750 --> 00:41:29,541
-sebelum membawanya ke grup.
+00:31:35,751 --> 00:31:39,293
+Faktanya, seiring berjalannya waktu,
 
 453
-00:41:30,041 --> 00:41:31,791
-Dia tak ada di sini, bukan?
+00:31:39,376 --> 00:31:44,459
+Saya pribadi telah memperhatikan
+peningkatan yang cukup signifikan...
 
 454
-00:41:32,541 --> 00:41:34,041
-Mari dengarkan.
+00:31:45,626 --> 00:31:47,876
+...dalam jumlah penyiksaan
+yang dilakukan secara menyeluruh.
 
 455
-00:41:34,125 --> 00:41:35,375
-Baiklah,
+00:31:47,959 --> 00:31:50,918
+Pak, tolong, saya butuh kepalanya.
 
 456
-00:41:36,458 --> 00:41:37,875
-cip air hancur.
+00:31:51,001 --> 00:31:53,668
+Ini satu-satunya cara agar
+aku bisa mendapatkan ayahku kembali.
 
 457
-00:41:38,541 --> 00:41:42,416
-Vault hanya punya air untuk menghidupi
-populasi selama dua bulan,
+00:31:53,751 --> 00:31:56,001
+Intinya adalah...
 
 458
-00:41:42,500 --> 00:41:44,500
-dan tak menghitung tahanan...
+00:31:56,084 --> 00:32:00,626
+Menurut saya, penelitian-penelitian
+itu benar.
 
 459
-00:41:44,583 --> 00:41:47,541
--Oke. Tidak apa-apa. Cukup.
--Terima kasih.
+00:32:00,709 --> 00:32:03,168
+Menyiksa seseorang tidak ada gunanya.
 
 460
-00:41:49,416 --> 00:41:51,250
-Itu buruk.
+00:32:03,251 --> 00:32:06,709
+Lalu mengapa… mengapa kamu melakukan ini?
 
 461
-00:41:51,333 --> 00:41:53,750
-Rapat ditunda.
+00:32:06,793 --> 00:32:09,709
+Yah, aku tidak menyiksamu, sayang.
 
 462
-00:41:53,833 --> 00:41:56,333
-Aku juga mau bilang,
-"rapat ditunda", jadi...
+00:32:10,751 --> 00:32:12,668
+Aku menggunakanmu sebagai umpan.
 
 463
-00:41:57,375 --> 00:41:58,666
-Itu berjalan dengan baik.
+00:32:16,001 --> 00:32:17,709
+[CX404 menggonggong]
 
 464
-00:42:02,541 --> 00:42:04,083
-Minum urinemu sendiri?
+00:32:17,793 --> 00:32:20,001
+[bersiul]
 
 465
-00:42:04,166 --> 00:42:05,875
--Kau bercanda?
--Entahlah.
+00:32:20,084 --> 00:32:22,168
+[siulan]
 
 466
-00:42:05,958 --> 00:42:07,416
-Mereka membunuh suamiku.
+00:32:23,043 --> 00:32:24,001
+Bagus.
 
 467
-00:42:11,708 --> 00:42:13,125
-Kau benar, kau tahu.
+00:32:24,084 --> 00:32:26,334
+[musik bernada suram dimainkan]
 
 468
-00:42:14,541 --> 00:42:16,125
-Jika ayahmu di sini, dia...
+00:32:35,168 --> 00:32:36,459
+[berteriak]
 
 469
-00:42:18,791 --> 00:42:20,041
-Akan lakukan hal benar.
+00:32:39,126 --> 00:32:40,626
+[berteriak]
 
 470
-00:42:33,333 --> 00:42:35,000
-Tak bisa hidup tanpa air.
+00:32:42,626 --> 00:32:44,626
+[musik yang mengganggu diputar]
 
 471
-00:42:44,833 --> 00:42:47,666
--Kau yakin tentang itu?
--Ghoul itu lewat sini.
+00:32:57,251 --> 00:32:58,459
+[gonggongan]
 
 472
-00:42:49,416 --> 00:42:51,375
+00:33:00,918 --> 00:33:03,793
+[makhluk menggeram]
+
+473
+00:33:13,876 --> 00:33:16,043
+[Lucy mendengus]
+
+474
+00:33:44,543 --> 00:33:46,418
+[gonggongan]
+
+475
+00:33:48,043 --> 00:33:51,459
+[Gulper berteriak]
+
+476
+00:33:51,543 --> 00:33:53,501
+[CX404 menggonggong]
+
+477
+00:33:53,584 --> 00:33:55,293
+Ah.
+
+478
+00:33:55,376 --> 00:33:57,043
+[menarik napas]
+
+479
+00:33:57,126 --> 00:33:59,001
+[menghela napas tajam]
+
+480
+00:33:59,084 --> 00:34:00,751
+[Lucy terengah-engah]
+
+481
+00:34:15,168 --> 00:34:16,959
+Bajingan!
+
+482
+00:34:17,959 --> 00:34:21,626
+Oh, maafkan aku, seharusnya aku
+membiarkanmu menggunakan aku sebagai umpan saja.
+
+483
+00:34:21,709 --> 00:34:23,293
+di sungai beracun?!
+
+484
+00:34:27,918 --> 00:34:29,001
+Sial!
+
+485
+00:34:29,084 --> 00:34:30,959
+[Lucy] Kamu tidak bisa memperlakukan orang seperti ini.
+
+486
+00:34:31,043 --> 00:34:32,626
+Benarkah? Kenapa begitu?
+
+487
+00:34:34,418 --> 00:34:36,168
+Karena aturan emas.
+
+488
+00:34:37,626 --> 00:34:41,084
+"Perlakukan orang lain seperti kamu ingin
+diperlakukan."
+
+489
+00:34:43,376 --> 00:34:45,959
+Pencernaan Gulpers itu sangat lambat.
+
+490
+00:34:46,043 --> 00:34:47,876
+Kamu punya waktu.
+
+491
+00:34:56,668 --> 00:34:58,251
+Tidak. Tidak, tidak, tidak.
+
+492
+00:34:58,334 --> 00:34:59,459
+Tidak. Berhenti.
+
+493
+00:34:59,543 --> 00:35:01,418
+[dengkur]
+
+494
+00:35:03,793 --> 00:35:05,584
+Kita mau pergi ke mana?
+
+495
+00:35:05,668 --> 00:35:06,876
+Bagaimana dengan kepalanya?
+
+496
+00:35:06,959 --> 00:35:08,376
+Aku butuh kepala itu untuk mendapatkan ayahku kembali.
+
+497
+00:35:08,459 --> 00:35:10,626
+Ya, gurun tandus punya
+aturan emasnya sendiri.
+
+498
+00:35:10,709 --> 00:35:11,709
+Oh? Apa itu?
+
+499
+00:35:11,793 --> 00:35:15,293
+Kau akan selalu teralihkan oleh hal-hal yang tidak penting
+setiap saat.
+
+500
+00:35:15,376 --> 00:35:16,959
+[gonggongan]
+
+501
+00:35:17,043 --> 00:35:19,376
+-Bagaimana dengan anjing itu?
+-Dia bukan milikku.
+
+502
+00:35:30,709 --> 00:35:33,084
+[musik lembut diputar]
+
+503
+00:35:34,168 --> 00:35:37,209
+Maaf, saya telah lalai
+dalam menjalankan tugas saya di sini.
+
+504
+00:35:37,293 --> 00:35:38,209
+[geraman]
+
+505
+00:35:40,001 --> 00:35:41,251
+[terdistorsi] Apa yang kamu lakukan?
+
+506
+00:35:41,334 --> 00:35:44,918
+Eh, cuma mengisi ulang kantung air Anda
+agar Anda tetap terhidrasi.
+
+507
+00:35:46,543 --> 00:35:47,709
+Benar.
+
+508
+00:35:50,959 --> 00:35:55,209
+Eh, mungkin akan lebih cepat jika Anda duduk.
+
+509
+00:35:59,168 --> 00:36:01,918
+Pasti kamu, eh, sudah melihat beberapa hal, ya?
+
+510
+00:36:02,001 --> 00:36:03,834
+Menjadi seorang ksatria.
+
+511
+00:36:03,918 --> 00:36:05,501
+Saya sudah melihat beberapa hal.
+
+512
+00:36:05,584 --> 00:36:08,084
+Saya tumbuh besar dengan bekerja di sebuah peternakan lalat.
+
+513
+00:36:08,168 --> 00:36:10,209
+Aku sering buang air besar sembarangan, jadi mereka memberi kami makan,
+
+514
+00:36:10,293 --> 00:36:13,168
+lalu mereka akan memberi makan kotoran kita
+kepada lalat.
+
+515
+00:36:13,251 --> 00:36:15,876
+Hancurkan dan jual sebagai protein.
+
+516
+00:36:15,959 --> 00:36:17,501
+Lagipula, itulah sebabnya aku sangat gemuk.
+
+517
+00:36:21,334 --> 00:36:24,418
+Jadi, mantan tuan tanahmu, eh,
+
+518
+00:36:24,501 --> 00:36:26,209
+Bagaimana dia meninggal?
+
+519
+00:36:27,251 --> 00:36:29,168
+Kamu mengenalnya?
+
+520
+00:36:29,251 --> 00:36:31,293
+Ya, aku-- aku memang melakukannya.
+
+521
+00:36:31,376 --> 00:36:32,876
+Ceritakan sesuatu tentang dia.
+
+522
+00:36:32,959 --> 00:36:36,043
+Yah, dia, eh, dia orang baik.
+
+523
+00:36:38,293 --> 00:36:40,501
+Katakan sesuatu yang negatif tentang dia.
+
+524
+00:36:40,584 --> 00:36:45,293
+Yah, eh, dia sudah meninggal.
+Entah kenapa, rasanya aneh.
+
+525
+00:36:45,376 --> 00:36:48,459
+-Sebuah perintah, tuanku.
+-Baik.
+
+526
+00:36:48,543 --> 00:36:51,418
+Eh, jujur ​​saja,
+
+527
+00:36:51,501 --> 00:36:55,334
+Aku dan teman-teman yang lain dulu
+cukup keras padanya.
+
+528
+00:36:55,418 --> 00:36:57,626
+Maksudnya, sering-sering memukulinya habis-habisan.
+
+529
+00:36:57,709 --> 00:36:59,584
+Ini bukan masalah pribadi, lho.
+
+530
+00:36:59,668 --> 00:37:01,126
+Hanya saja...
+
+531
+00:37:02,376 --> 00:37:05,043
+...ya, Anda tahu, orang-orang di pangkalan,
+
+532
+00:37:05,126 --> 00:37:08,501
+Mereka dulu sering memukuli saya
+habis-habisan.
+
+533
+00:37:10,001 --> 00:37:14,709
+Pengiriman rekrutan baru ini telah tiba,
+dan, eh, salah satu dari mereka adalah Maximus.
+
+534
+00:37:14,793 --> 00:37:16,334
+Jadi aku punya ide lucu ini,
+
+535
+00:37:16,418 --> 00:37:18,751
+Bagaimana kalau kita menghajar
+orang itu habis-habisan saja?
+
+536
+00:37:18,834 --> 00:37:20,626
+Dan itu berhasil.
+
+537
+00:37:20,709 --> 00:37:24,126
+Ya, aku memang sangat populer. Itu luar biasa.
+
+538
+00:37:24,209 --> 00:37:27,168
+Aku hanya berharap dia hidup cukup lama untuk menemukan
+orang lain untuk dipukuli, kau tahu?
+
+539
+00:37:27,251 --> 00:37:29,376
+Rasanya memang adil.
+
+540
+00:37:29,459 --> 00:37:31,918
+Saya menyadari bahwa, eh,
+orang meninggal setiap saat.
+
+541
+00:37:32,001 --> 00:37:34,501
+Itulah hukum di Tanah Gersang,
+jadi siapa peduli, kan?
+
+542
+00:37:35,709 --> 00:37:39,501
+Tapi tetap saja, eh, saya merasa tidak enak.
+
+543
+00:37:41,376 --> 00:37:43,501
+Jangan merasa buruk.
+
+544
+00:37:43,584 --> 00:37:47,793
+Seperti yang kau katakan,
+itu adalah hukum Tanah Gersang.
+
+545
+00:37:49,834 --> 00:37:52,584
+Ayo pergi. Hari semakin gelap.
+
+546
+00:37:52,668 --> 00:37:54,668
+Ya.
+
+547
+00:37:56,168 --> 00:37:58,459
+[musik melankolis dimainkan]
+
+548
+00:38:02,834 --> 00:38:04,709
+[Thaddeus] Datang!
+
+549
+00:38:09,918 --> 00:38:12,293
+[Woody] Kita bisa menilai seseorang,
+dan sebuah masyarakat,
+
+550
+00:38:12,376 --> 00:38:13,918
+melalui cara mereka memperlakukan musuh mereka.
+
+551
+00:38:14,001 --> 00:38:17,459
+Dan inilah kita,
+dengan 16 individu yang sangat kejam.
+
+552
+00:38:17,543 --> 00:38:21,334
+terkurung di
+ruang baca kami yang untuk sementara waktu dialihfungsikan.
+
+553
+00:38:21,418 --> 00:38:24,168
+Ini adalah dilema etika
+yang belum pernah kita hadapi sebelumnya.
+
+554
+00:38:24,251 --> 00:38:27,001
+[Reg] Secara pribadi, saya akan mengatakan
+ini lebih merupakan peluang etis.
+
+555
+00:38:27,084 --> 00:38:30,626
+untuk menunjukkan kepada penghuni permukaan,
+dan kepada satu sama lain,
+
+556
+00:38:30,709 --> 00:38:34,209
+Inilah yang kami maksud ketika kami mengatakan
+akan membangun dunia yang lebih baik.
+
+557
+00:38:34,293 --> 00:38:36,793
+Terima kasih, Reg.
+Itu sudut pandang yang positif.
+
+558
+00:38:36,876 --> 00:38:38,918
+-[suara mikrofon berderit]
+-Ini bukan kabar baik bagi saya.
+
+559
+00:38:39,001 --> 00:38:40,918
+Ini benar-benar kenyataan!
+
+560
+00:38:41,001 --> 00:38:43,918
+Oke, baiklah, eh, faktanya tetap sama
+
+561
+00:38:44,001 --> 00:38:46,459
+Kita perlu memutuskan
+apa yang harus dilakukan terhadap para tahanan ini.
+
+562
+00:38:46,543 --> 00:38:49,918
+Dan itu adalah keputusan
+yang perlu kita buat secara kolektif.
+
+563
+00:38:50,001 --> 00:38:52,501
+Dengan cara yang sesuai dengan nilai-nilai yang kita anut bersama.
+
+564
+00:38:52,584 --> 00:38:55,209
+-Ya.
+-[gumaman pelan yang saling tumpang tindih]
+
+565
+00:38:57,293 --> 00:39:02,168
+Saya rasa percakapan ini akan lebih bermanfaat
+jika disertai dengan beberapa ide konkret.
+
+566
+00:39:02,251 --> 00:39:04,418
+Nah, tahukah kamu?
+
+567
+00:39:04,501 --> 00:39:06,959
+Pemuda
+yang diinterogasi Woody pagi ini?
+
+568
+00:39:07,043 --> 00:39:08,834
+Dia meninggalkan kesan mendalam padaku.
+
+569
+00:39:08,918 --> 00:39:11,459
+Itulah pria
+yang memperlihatkan lubang duburnya padaku.
+
+570
+00:39:11,543 --> 00:39:13,209
+-[penonton tersentak]
+-Ya, tapi apa yang saya ambil dari itu
+
+571
+00:39:13,293 --> 00:39:15,626
+adalah keinginan untuk berkomunikasi.
+
+572
+00:39:15,709 --> 00:39:18,084
+Untuk menjembatani
+perbedaan budaya.
+
+573
+00:39:18,168 --> 00:39:20,543
+Itulah percikan yang bisa kita manfaatkan...
+
+574
+00:39:20,626 --> 00:39:22,626
+untuk menciptakan warga negara yang hebat.
+
+575
+00:39:22,709 --> 00:39:25,084
+Mengingat jumlah kita yang semakin berkurang akhir-akhir ini,
+
+576
+00:39:25,168 --> 00:39:28,834
+Solusi yang paling etis adalah
+merehabilitasi para narapidana.
+
+577
+00:39:28,918 --> 00:39:31,501
+lalu mengintegrasikan mereka
+ke dalam Vault Society kita.
+
+578
+00:39:31,584 --> 00:39:34,043
+-[obrolan yang tidak jelas dan tumpang tindih]
+-[suara derit mikrofon]
+
+579
+00:39:34,126 --> 00:39:38,709
+[Woody] Agar jelas, ini bukanlah proses
+yang akan terjadi dalam semalam.
+
+580
+00:39:38,793 --> 00:39:40,751
+Berdasarkan apa yang saya lihat pagi ini,
+
+581
+00:39:40,834 --> 00:39:43,543
+-Ini mungkin membutuhkan waktu bertahun-tahun.
+-[kerumunan bergumam]
+
+582
+00:39:43,626 --> 00:39:46,001
+-Tapi--
+-Tapi... tidak ada apa-apa
+
+583
+00:39:46,084 --> 00:39:48,751
+Kita tidak bisa melakukan apa pun
+jika kita sudah bertekad!
+
+584
+00:39:48,834 --> 00:39:51,459
+-Ya!
+-Ya!
+
+585
+00:39:52,793 --> 00:39:57,168
+Aku bisa mengajari para perampok itu Shakespeare—
+dan ketika mereka siap, Marlowe.
+
+586
+00:39:57,251 --> 00:39:58,834
+[Marianne] Aku tidak ingin bersikap tidak peka,
+
+587
+00:39:58,918 --> 00:40:01,959
+Tapi menurutku Shakespeare mungkin
+terlalu rumit untuk orang-orang ini.
+
+588
+00:40:02,043 --> 00:40:04,084
+Baiklah, saya ingin
+memulai dengan kerangka moral.
+
+589
+00:40:04,168 --> 00:40:06,418
+Kant, Mill dan seterusnya.
+
+590
+00:40:06,501 --> 00:40:08,918
+Saya akan dengan senang hati mengajari mereka
+kalkulus tingkat dasar.
+
+591
+00:40:09,001 --> 00:40:10,376
+[mencemooh]
+
+592
+00:40:10,459 --> 00:40:12,209
+[Reg] Apakah ada sesuatu yang
+ingin Anda sampaikan?
+
+593
+00:40:12,293 --> 00:40:14,293
+Norma?
+
+594
+00:40:16,251 --> 00:40:18,376
+[musik lambat dan menyeramkan dimainkan]
+
+595
+00:40:18,459 --> 00:40:20,793
+Aku tidak tahu. Kurasa bukan
+tugas kita untuk membantu orang-orang ini.
+
+596
+00:40:20,876 --> 00:40:23,668
+-Mereka adalah pembunuh.
+-Mereka tidak tahu apa-apa.
+
+597
+00:40:23,751 --> 00:40:25,251
+[Marianne] Dan bagaimana mungkin mereka
+
+598
+00:40:25,334 --> 00:40:27,543
+-tanpa pendidikan formal?
+-Norm,
+
+599
+00:40:27,626 --> 00:40:31,543
+Kawan, kenyataan pahitnya adalah,
+kita tidak bisa membiarkan mereka pergi begitu saja.
+
+600
+00:40:31,626 --> 00:40:33,709
+[tertawa] Eh, begini saja,
+
+601
+00:40:33,793 --> 00:40:36,251
+Mereka memiliki pengetahuan mendalam
+tentang keamanan brankas kami.
+
+602
+00:40:36,334 --> 00:40:39,543
+-[Steph mencibir pelan]
+-[Reg] Jadi, apa yang kau usulkan kita lakukan?
+
+603
+00:40:41,543 --> 00:40:43,126
+Kita bisa melakukan
+apa yang akan mereka lakukan kepada kita.
+
+604
+00:40:43,209 --> 00:40:44,501
+-[penonton tersentak]
+-Wow.
+
+605
+00:40:44,584 --> 00:40:45,876
+Astaga, Norm.
+
+606
+00:40:46,918 --> 00:40:48,876
+[Betty] Norm muda adalah
+
+607
+00:40:48,959 --> 00:40:50,959
+hanya mengungkapkan perasaan.
+
+608
+00:40:51,043 --> 00:40:53,751
+Aku tahu. Aku punya amarah. Kita semua punya amarah.
+
+609
+00:40:53,834 --> 00:40:55,876
+Tapi saya rasa Anda akan setuju.
+
+610
+00:40:55,959 --> 00:41:00,209
+bahwa membunuh para tahanan kita ini
+bukanlah hal yang sedang dipertimbangkan secara serius.
+
+611
+00:41:00,293 --> 00:41:01,751
+[wanita] Benar sekali.
+
+612
+00:41:01,834 --> 00:41:03,251
+-Dengar! Dengar!
+-[kerumunan bergumam]
+
+613
+00:41:03,334 --> 00:41:05,626
+Maafkan aku. Kamu benar.
+
+614
+00:41:05,709 --> 00:41:08,418
+Bukanlah niat saya
+untuk mempertanyakan kepemimpinan Anda, Pengawas.
+
+615
+00:41:08,501 --> 00:41:10,668
+-Terima kasih.
+-Terima kasih.
+-[suara derit mikrofon]
+
+616
+00:41:10,751 --> 00:41:13,459
+[insinyur] Baik. Tuan-tuan?
+
+617
+00:41:13,543 --> 00:41:15,918
+Uh, Tuan-tuan? Uh, uh, bolehkah saya...
+
+618
+00:41:16,001 --> 00:41:17,251
+Bolehkah saya berbicara dengan Anda sebentar?
+
+619
+00:41:17,334 --> 00:41:18,584
+Eh, ini tentang Water Chip.
+
+620
+00:41:18,668 --> 00:41:20,543
+Teruskan.
+
+621
+00:41:22,543 --> 00:41:24,834
+Eh, ini... ini jenis hal seperti itu
+
+622
+00:41:24,918 --> 00:41:27,709
+Pengawas MacLean lebih memilih
+untuk membahasnya, eh, secara pribadi?
+
+623
+00:41:27,793 --> 00:41:29,584
+Eh, sebelum dibawa ke seluruh grup?
+
+624
+00:41:29,668 --> 00:41:32,293
+-[suara mikrofon berderit]
+-Nah, dia tidak ada di sini sekarang, kan?
+
+625
+00:41:32,376 --> 00:41:34,084
+Mari kita dengar.
+
+626
+00:41:34,168 --> 00:41:36,334
+Oke, baiklah, eh...
+
+627
+00:41:36,418 --> 00:41:37,959
+Chip Air tersebut telah rusak.
+
+628
+00:41:38,043 --> 00:41:40,376
+-[kerumunan berteriak]
+-Gudang itu hanya memiliki cukup air untuk menyimpan
+
+629
+00:41:40,459 --> 00:41:42,459
+Populasi kita hidup selama, eh, dua bulan.
+
+630
+00:41:42,543 --> 00:41:45,001
+Dan—dan itu belum termasuk
+para tahanan, yang—
+
+631
+00:41:45,084 --> 00:41:47,584
+-Oke. Itu sudah cukup.
+-Terima kasih.
+
+632
+00:41:47,668 --> 00:41:49,293
+-[Reg] Uh...
+-[Woody] Um...
+
+633
+00:41:49,376 --> 00:41:52,418
+-[kerumunan bergumam]
+-[Reg] Oke.
+
+634
+00:41:52,501 --> 00:41:53,626
+Uh... rapat ditunda.
+
+635
+00:41:53,709 --> 00:41:56,459
+[Woody] Saya juga mau mengatakan
+rapat ditunda, jadi...
+
+636
+00:41:57,418 --> 00:41:58,751
+Itu berjalan dengan baik.
+
+637
+00:42:01,001 --> 00:42:03,001
+[obrolan yang tidak jelas dan tumpang tindih]
+
+638
+00:42:05,751 --> 00:42:08,001
+Mereka membunuh suami saya.
+
+639
+00:42:11,751 --> 00:42:14,251
+Kamu benar, lho.
+
+640
+00:42:14,334 --> 00:42:16,209
+Jika ayahmu ada di sini, dia...
+
+641
+00:42:18,418 --> 00:42:20,834
+...dia akan melakukan hal yang benar.
+
+642
+00:42:26,584 --> 00:42:29,209
+[musik dramatis dimainkan]
+
+643
+00:42:38,709 --> 00:42:40,709
+[berkicau]
+
+644
+00:42:42,626 --> 00:42:44,543
+[CX404 menggonggong]
+
+645
+00:42:44,626 --> 00:42:46,334
+[Maximus] [terdistorsi] Apakah kau yakin
+tentang ini?
+
+646
+00:42:46,418 --> 00:42:47,709
+[Thaddeus] Tertulis bahwa ghoul ada di arah sini.
+
+647
+00:42:47,793 --> 00:42:49,376
+[Meteran rad mencapai puncaknya]
+
+648
+00:42:49,459 --> 00:42:51,459
 -Tunggu sebentar.
 -Apa?
 
-473
-00:42:52,916 --> 00:42:54,500
-Hanya saja, ini...
+649
+00:42:52,626 --> 00:42:56,334
+Eh, begini saja, um... Yah, eh--
 
-474
-00:42:55,458 --> 00:42:57,083
--Yah...
--Apa?
+650
+00:42:56,418 --> 00:42:58,959
+-[Maximus] Apa?
+-[Thaddeus] Baru saja terlintas di pikiranku.
 
-475
-00:42:57,708 --> 00:42:58,875
-Baru terpikirkan.
+651
+00:43:00,251 --> 00:43:03,668
+Eh, kita pasti akan menemukan
+sesuatu yang menjijikkan.
 
-476
-00:43:00,458 --> 00:43:03,791
-Kita mendapat jejak monster
-atau semacamnya.
+652
+00:43:03,751 --> 00:43:05,334
+Saya kurang yakin...
 
-477
-00:43:03,875 --> 00:43:05,291
-Hanya tidak yakin...
+653
+00:43:05,418 --> 00:43:07,959
+Saya tidak yakin
+kita sedang melacak kejahatan yang tepat.
 
-478
-00:43:05,375 --> 00:43:07,875
-Aku tak yakin
-kita melacak monster yang benar.
+654
+00:43:09,334 --> 00:43:11,418
+[suara percikan air yang keras]
 
-479
-00:43:14,916 --> 00:43:16,291
-Bodoh.
+655
+00:43:14,959 --> 00:43:17,293
+-[Maximus] Dasar bodoh!
+-Itu kesalahanku.
 
-480
-00:43:16,375 --> 00:43:17,666
-Ini kesalahanku.
+656
+00:43:17,376 --> 00:43:20,918
+Jika Anda mengizinkan saya memimpin,
+saya akan memimpin.
 
-481
-00:43:17,750 --> 00:43:20,833
-Kalau kau mengizinkanku memimpin,
-aku akan memimpin.
+657
+00:43:22,584 --> 00:43:24,001
+[menghela napas]
 
-482
-00:43:23,291 --> 00:43:26,333
-Ayolah. Aku adalah kesatria
-di Persaudaraan Baja.
+658
+00:43:24,084 --> 00:43:26,418
+[dengan pelan] Aku adalah seorang Ksatria
+dari Persaudaraan Baja.
 
-483
-00:43:26,416 --> 00:43:28,041
+659
+00:43:26,501 --> 00:43:28,084
 -Kembali ke pantai.
--Pak...
+-Tapi Pak--
 
-484
-00:43:28,125 --> 00:43:29,333
-Pergi!
+660
+00:43:28,168 --> 00:43:31,084
+-Silakan!
+-Terima kasih, Pak.
 
-485
-00:43:30,041 --> 00:43:31,000
-Terima kasih, Pak.
+661
+00:43:35,793 --> 00:43:37,709
+[klik lembut]
 
-486
-00:44:09,750 --> 00:44:11,625
-Sial.
+662
+00:43:50,293 --> 00:43:51,876
+-[geraman]
+-[tembakan dilepaskan]
 
-487
-00:44:11,958 --> 00:44:12,958
-Tuanku!
+663
+00:43:51,959 --> 00:43:53,668
+[geraman bertanya]
 
-488
-00:44:14,083 --> 00:44:15,166
-Aku di belakangmu.
+664
+00:43:55,251 --> 00:43:57,959
+[menggeram]
 
-489
-00:44:15,250 --> 00:44:16,500
-Kesatria Titus!
+665
+00:43:58,043 --> 00:44:01,293
+[♪ Glenn Miller: "In the Mood"]
 
-490
-00:44:16,583 --> 00:44:17,791
-Tenang.
+666
+00:44:01,376 --> 00:44:03,751
+[geraman rendah]
 
-491
-00:44:26,291 --> 00:44:27,458
-Aku akan masuk!
+667
+00:44:03,834 --> 00:44:05,584
+[gemuruh]
 
-492
-00:44:28,333 --> 00:44:29,166
-Aku memegangmu!
+668
+00:44:07,751 --> 00:44:09,459
+[teriakan bernada tinggi]
 
-493
-00:44:32,500 --> 00:44:36,041
-<i>Ad Victoriam!</i>
+669
+00:44:09,543 --> 00:44:11,668
+-[Maximus] Sial, sial, sial, sial.
+-[Thaddeus berteriak]
 
-494
-00:45:06,000 --> 00:45:07,041
-Kau menyelamatkanku.
+670
+00:44:11,751 --> 00:44:15,209
+-Tuanku! [berteriak]
+-Aku menangkapmu!
 
-495
-00:45:08,666 --> 00:45:09,791
-Kau lebih dahulu.
+671
+00:44:15,293 --> 00:44:16,543
+Ksatria Titus!
 
-496
-00:45:48,791 --> 00:45:49,958
-Apa itu...
+672
+00:44:16,626 --> 00:44:18,584
+[menggeram]
 
-497
-00:45:51,791 --> 00:45:53,125
+673
+00:44:18,668 --> 00:44:20,459
+[teriakan bernada tinggi]
+
+674
+00:44:20,543 --> 00:44:23,584
+[berteriak]
+
+675
+00:44:25,334 --> 00:44:26,251
+[menelan ludah dalam-dalam]
+
+676
+00:44:26,334 --> 00:44:28,293
+Aku masuk! [teriak]
+
+677
+00:44:28,376 --> 00:44:31,584
+-Aku menangkapmu!
+-[berteriak]
+
+678
+00:44:31,668 --> 00:44:33,209
+[Maximus mendengus]
+
+679
+00:44:33,293 --> 00:44:36,084
+[teriakan] Kemenangan!
+
+680
+00:44:36,168 --> 00:44:39,334
+[Maximus berteriak]
+
+681
+00:44:39,418 --> 00:44:42,709
+[geraman rendah]
+
+682
+00:44:42,793 --> 00:44:44,543
+[erangan]
+
+683
+00:44:46,376 --> 00:44:48,168
+[teriakan bernada tinggi]
+
+684
+00:44:48,251 --> 00:44:51,126
+[Thaddeus berteriak]
+
+685
+00:44:51,209 --> 00:44:53,459
+[Gulper mengerang]
+
+686
+00:44:53,543 --> 00:44:55,751
+[Thaddeus mengerang, merintih]
+
+687
+00:45:02,459 --> 00:45:04,001
+[Maximus] Ah.
+
+688
+00:45:06,043 --> 00:45:07,709
+-Kau menyelamatkanku!
+-Hah.
+
+689
+00:45:07,793 --> 00:45:10,126
+Kamu menyelamatkanku duluan.
+
+690
+00:45:15,001 --> 00:45:17,793
+[musik kontemplatif diputar]
+
+691
+00:45:19,751 --> 00:45:21,293
+[gonggongan]
+
+692
+00:45:28,709 --> 00:45:30,709
+Hah. Oh.
+
+693
+00:45:33,834 --> 00:45:36,793
+[musik bernada suram dimainkan]
+
+694
+00:45:38,668 --> 00:45:41,376
+[CX404 merintih]
+
+695
+00:45:45,626 --> 00:45:48,293
+[CX404 mengendus]
+
+696
+00:45:48,376 --> 00:45:50,584
+Apakah itu...?
+
+697
+00:45:50,668 --> 00:45:52,834
 Kepala.
 
-498
-00:45:53,208 --> 00:45:54,458
-Itu kepalanya!
+698
+00:45:52,918 --> 00:45:54,501
+[Thaddeus] Kepalanya?!
 
-499
-00:45:54,541 --> 00:45:57,083
+699
+00:45:54,584 --> 00:45:56,793
 Itu kepalanya! Ya!
 
-500
-00:45:57,166 --> 00:45:58,875
+700
+00:45:56,876 --> 00:45:58,959
+-Ya!
+-[ups]
+
+701
+00:45:59,043 --> 00:46:00,459
 Ya!
 
-501
-00:45:58,958 --> 00:46:00,375
-Ya!
+702
+00:46:00,543 --> 00:46:02,793
+[musik lambat dan suram dimainkan]
 
-502
-00:46:22,000 --> 00:46:25,000
-{\an8}TUR STUDIO CRESCENT CALIFORNIA
+703
+00:46:29,376 --> 00:46:31,418
+♪ ♪
 
-503
-00:46:50,791 --> 00:46:51,625
+704
+00:46:37,793 --> 00:46:39,793
+[terengah-engah]
+
+705
+00:46:50,584 --> 00:46:52,334
 Pak.
 
-504
-00:46:52,291 --> 00:46:53,291
-Pak, tolong.
+706
+00:46:52,418 --> 00:46:55,376
+Pak, tolong. Saya butuh air.
 
-505
-00:46:54,375 --> 00:46:55,291
-Aku butuh air.
+707
+00:46:56,459 --> 00:46:58,168
+Silakan.
 
-506
-00:46:56,750 --> 00:46:57,750
-Tolong.
+708
+00:46:58,251 --> 00:47:00,876
+[terengah-engah]
 
-507
-00:47:03,458 --> 00:47:04,750
-Tolong.
+709
+00:47:03,418 --> 00:47:04,834
+Silakan!
 
-508
-00:47:54,916 --> 00:47:57,833
-Air di mana-mana
-dan tak ada yang bisa diminum.
+710
+00:47:10,168 --> 00:47:12,668
+[terengah-engah]
 
-509
-00:47:59,208 --> 00:48:01,583
-Tak banyak tersisa di sini, Kaum Vault.
+711
+00:47:12,751 --> 00:47:14,751
+[musik yang tenang dan tegang dimainkan]
 
-510
-00:48:02,875 --> 00:48:04,041
-Kau akan lihat.
+712
+00:47:38,918 --> 00:47:41,084
+[Meteran rad mencapai puncaknya]
 
-511
-00:48:05,208 --> 00:48:06,666
-Itukah yang terjadi padamu?
+713
+00:47:54,793 --> 00:47:58,334
+Air, air di mana-mana,
+tapi tak setetes pun untuk diminum.
 
-512
-00:48:08,958 --> 00:48:10,125
-Radiasi?
+714
+00:47:59,251 --> 00:48:01,584
+Tidak banyak yang tetap bersih di sini, Vaultie.
 
-513
-00:48:11,041 --> 00:48:12,458
-Semacam itu.
+715
+00:48:02,918 --> 00:48:04,126
+Kamu akan lihat.
 
-514
-00:48:26,541 --> 00:48:29,541
-PENAMPUNGAN VAULT
+716
+00:48:05,168 --> 00:48:07,293
+Apakah itu yang terjadi padamu?
 
-515
-00:49:08,000 --> 00:49:10,083
-Kau siap untuk bertemu dewan?
+717
+00:48:07,376 --> 00:48:10,209
+[terengah-engah] Radiasi?
 
-516
-00:49:10,166 --> 00:49:11,750
-Kucoba tak mempermalukanmu.
+718
+00:48:10,293 --> 00:48:12,459
+Kurang lebih seperti itu.
 
-517
-00:49:12,750 --> 00:49:14,166
-Namun, tidak janji.
+719
+00:48:17,293 --> 00:48:19,293
+[Lucy terengah-engah]
 
-518
-00:49:15,833 --> 00:49:17,833
--Tuan Howard.
+720
+00:48:29,251 --> 00:48:32,001
+[tembakan senjata]
+
+721
+00:48:35,376 --> 00:48:37,584
+[terengah-engah, menarik napas pelan]
+
+722
+00:48:41,543 --> 00:48:43,459
+[angin bersiul]
+
+723
+00:48:43,543 --> 00:48:45,501
+[♪ Buck Owens & the Buckaroos:
+"Bertindaklah Secara Alami"]
+
+724
+00:48:51,959 --> 00:48:56,376
+♪Mereka akan memasukkan saya ke dalam film♪
+
+725
+00:48:57,418 --> 00:49:00,626
+♪ Mereka akan menjadikan
+aku bintang besar ♪
+
+726
+00:49:00,709 --> 00:49:02,543
+[bersiul]
+
+727
+00:49:02,626 --> 00:49:06,418
+♪ Kami akan membuat film
+tentang seorang pria yang sedih dan kesepian...
+
+728
+00:49:06,501 --> 00:49:08,543
+-Ya.
+-Oke.
+
+729
+00:49:08,626 --> 00:49:10,293
+Apakah Anda siap bertemu dengan para eksekutif?
+
+730
+00:49:10,376 --> 00:49:11,834
+Eh, aku akan berusaha untuk tidak mempermalukanmu.
+
+731
+00:49:11,918 --> 00:49:14,251
+Namun, tidak ada janji.
+
+732
+00:49:14,334 --> 00:49:16,709
+-Baiklah.
+-[Yaffe] Tuan Howard.
+
+733
+00:49:16,793 --> 00:49:18,543
 -Halo. Hai.
-
-519
-00:49:17,916 --> 00:49:20,416
--Senang bertemu.
 -Senang bertemu denganmu.
 
-520
-00:49:20,500 --> 00:49:22,541
+734
+00:49:18,626 --> 00:49:20,709
+Hai, senang bertemu denganmu.
+
+735
+00:49:20,793 --> 00:49:24,001
 Atas nama seluruh keluarga Vault-Tec,
+kami ingin menyampaikan betapa senangnya kami
 
-521
-00:49:22,625 --> 00:49:24,250
-ingin katakan kami senang
+736
+00:49:24,084 --> 00:49:26,584
+bahwa Barb bisa menggunakan koneksinya
+untuk menghubungimu.
 
-522
-00:49:24,333 --> 00:49:26,666
-Barb dapat gunakan koneksinya untukmu.
+737
+00:49:26,668 --> 00:49:29,168
+Anda tahu, saya belum pernah membuat
+iklan sebelumnya seumur hidup saya.
 
-523
-00:49:26,750 --> 00:49:29,083
-Aku tak pernah lakukan iklan sebelumnya.
+738
+00:49:29,251 --> 00:49:30,376
+Hmm.
 
-524
-00:49:30,916 --> 00:49:33,291
-Namun,
-istriku tak pernah memintaku, jadi...
+739
+00:49:30,459 --> 00:49:33,334
+Tapi,
+istriku juga tidak pernah memintaku untuk melakukan itu, jadi...
 
-525
-00:49:34,500 --> 00:49:35,500
-Ya.
+740
+00:49:33,418 --> 00:49:34,959
+-[tertawa]
+-Ya.
 
-526
-00:49:36,041 --> 00:49:36,875
-Oke.
+741
+00:49:35,043 --> 00:49:38,084
+Oke. Eh, di sini?
 
-527
-00:49:36,958 --> 00:49:38,041
-Di sini?
+742
+00:49:38,168 --> 00:49:43,001
+Hah? Ya. Um...
 
-528
-00:49:40,833 --> 00:49:41,833
-Ya.
+743
+00:49:43,084 --> 00:49:46,001
+-[tepuk tangan]
+-Ah.
 
-529
-00:49:46,125 --> 00:49:48,625
-Terima kasih banyak.
+744
+00:49:46,084 --> 00:49:49,209
+Terima kasih. Terima kasih.
+Eh, terima kasih banyak.
 
-530
-00:49:50,291 --> 00:49:52,833
-Terima kasih. Setelan ini ketat.
+745
+00:49:50,251 --> 00:49:52,459
+Eh, ini... Terima kasih.
+Eh, setelan ini ketat.
 
-531
-00:49:52,916 --> 00:49:54,625
-Sungguh menghalangi radiasi?
+746
+00:49:52,543 --> 00:49:54,709
+-Apakah benda ini benar-benar memblokir radiasi?
+-[bunyi jepretan kamera]
 
-532
-00:49:57,458 --> 00:49:58,750
-Tentu.
+747
+00:49:57,418 --> 00:50:00,251
+-Tentu saja.
+-[Cooper] Jika boleh saya katakan, III...
 
-533
-00:49:58,833 --> 00:50:00,166
-Jika boleh kubilang...
+748
+00:50:00,334 --> 00:50:03,126
+-Kalian semua sedang melakukan, um, pekerjaan Tuhan di sini.
+-[bunyi jepretan kamera]
 
-534
-00:50:00,250 --> 00:50:04,375
-kalian semua melakukan pekerjaan mulia
+749
+00:50:03,209 --> 00:50:06,376
+Dan, eh, atas nama
+setiap warga Amerika yang baik,
 
-535
-00:50:04,458 --> 00:50:07,666
-dan atas nama orang Amerika,
-ingin ucapkan terima kasih.
+750
+00:50:06,459 --> 00:50:08,584
+Saya hanya ingin mengucapkan terima kasih.
 
-536
-00:50:09,958 --> 00:50:11,875
-Ya, untukmu.
+751
+00:50:08,668 --> 00:50:11,918
+Oh. Eh, untukmu. Ya.
 
-537
-00:50:12,500 --> 00:50:14,333
-Baiklah, ini dia.
+752
+00:50:12,001 --> 00:50:13,959
+Baiklah... [berdehem] Oke, mari kita mulai.
 
-538
-00:50:19,541 --> 00:50:20,583
-Bagaimana jika ini?
+753
+00:50:14,043 --> 00:50:19,043
+♪ Baiklah, aku yakin
+aku akan menjadi bintang besar ♪
 
-539
-00:50:27,916 --> 00:50:29,041
-Aku tidak tahu.
+754
+00:50:19,126 --> 00:50:20,543
+-Eh, seperti ini.
+-♪ Mungkin bisa memenangkan Oscar ♪
 
-540
-00:50:33,166 --> 00:50:34,708
-Hei, aku punya ide.
+755
+00:50:20,626 --> 00:50:23,668
+♪ Kamu tidak akan pernah tahu ♪
 
-541
-00:50:34,791 --> 00:50:37,250
-Bagaimana jika lakukan acungan jempol?
+756
+00:50:24,709 --> 00:50:26,959
+♪ Filmnya akan ♪
 
-542
-00:50:37,750 --> 00:50:38,875
-Lakukanlah, Coop.
+757
+00:50:27,043 --> 00:50:29,834
+-♪ Jadikan aku bintang besar ♪
+-Tidak, tidak, tidak.
 
-543
-00:50:39,458 --> 00:50:41,291
+758
+00:50:29,918 --> 00:50:32,626
+♪ Karena aku bisa memainkan peran itu dengan sangat baik...
+
+759
+00:50:32,709 --> 00:50:35,418
+Hei, aku punya ide. Bagaimana kalau, eh...
+
+760
+00:50:35,501 --> 00:50:37,334
+Bagaimana jika saya... misalnya
+, mengacungkan jempol?
+
+761
+00:50:37,418 --> 00:50:38,959
+Silakan, Coop.
+
+762
+00:50:39,043 --> 00:50:41,334
 Kau memanggilnya Coop?
 
-544
-00:53:37,583 --> 00:53:39,583
-Terjemahan subtitle oleh D I Padmadiwiria
+763
+00:50:41,418 --> 00:50:45,043
+♪ Maka aku tahu
+kau akan melihatnya dengan jelas ♪
 
-545
-00:53:39,666 --> 00:53:41,666
-Supervisor Kreasi
-Bima Sakti GASENDO
+764
+00:50:46,251 --> 00:50:50,709
+♪ Orang paling bodoh
+yang pernah mencapai puncak kesuksesan ♪
+
+765
+00:50:51,376 --> 00:50:55,584
+♪ Dan yang perlu kulakukan hanyalah bersikap natural ♪
+
+766
+00:51:01,418 --> 00:51:05,751
+♪ Kita akan membuat adegan
+tentang seorang pria yang sedih dan kesepian ♪
+
+767
+00:51:06,751 --> 00:51:11,626
+♪ Dan memohon sambil berlutut ♪
+
+768
+00:51:11,709 --> 00:51:16,918
+♪ Aku akan memainkan peran itu
+, tapi aku tidak perlu berlatih ♪
+
+769
+00:51:17,001 --> 00:51:21,668
+♪ Yang perlu kulakukan hanyalah bersikap wajar ♪
+
+770
+00:51:21,751 --> 00:51:26,834
+♪ Baiklah, aku yakin
+aku akan menjadi bintang besar ♪
+
+771
+00:51:26,918 --> 00:51:31,501
+♪ Mungkin akan memenangkan Oscar, kita tidak pernah tahu ♪
+
+772
+00:51:32,501 --> 00:51:36,459
+♪ Film ini akan membuatku menjadi bintang besar ♪
+
+773
+00:51:37,459 --> 00:51:42,543
+♪ Karena aku bisa memainkan peran itu dengan sangat baik ♪
+
+774
+00:51:42,626 --> 00:51:46,668
+♪ Semoga kamu datang
+dan menontonku di film ini ♪
+
+775
+00:51:47,918 --> 00:51:51,876
+♪ Dan kemudian aku akan tahu
+bahwa kau akan melihatnya dengan jelas ♪
+
+776
+00:51:53,084 --> 00:51:57,918
+♪ Orang paling bodoh
+yang pernah mencapai puncak kesuksesan ♪
+
+777
+00:51:58,001 --> 00:52:02,751
+♪ Dan yang perlu kulakukan hanyalah bersikap natural ♪♪
+
+778
+00:52:07,543 --> 00:52:09,543
+[musik tenang dan tegang diputar]
+
+779
+00:52:29,626 --> 00:52:31,626
+♪ ♪
+
+780
+00:53:01,626 --> 00:53:03,626
+♪ ♪
+
+781
+00:53:33,251 --> 00:53:35,251
+♪ ♪
 
